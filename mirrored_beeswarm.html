@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flavor Volatiles Atlas</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #EFE9E1;
+            --bg-secondary: #F5F0E8;
+            --bg-card: #FDFCFA;
+            --text-primary: #2a2420;
+            --text-secondary: #5a534d;
+            --accent-animal: #9a5b2b;
+            --accent-plant: #307d5b;
+            --border-color: #d3cdc3;
+            --glow-animal: rgba(154, 91, 43, 0.3);
+            --glow-plant: rgba(48, 125, 91, 0.3);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            padding: 40px 20px;
+            background-image:
+                radial-gradient(circle at 20% 30%, rgba(154, 91, 43, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(48, 125, 91, 0.05) 0%, transparent 40%);
+        }
+
+        #container {
+            max-width: 1600px;
+            margin: 0 auto;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 60px;
+            box-shadow:
+                0 10px 40px rgba(0, 0, 0, 0.08),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6);
+            position: relative;
+            overflow: hidden;
+        }
+
+        #container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg,
+                transparent 0%,
+                var(--accent-animal) 20%,
+                var(--accent-plant) 80%,
+                transparent 100%);
+            opacity: 0.4;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .logo {
+            position: absolute;
+            top: 0;
+            right: 0;
+            height: 80px;
+            width: auto;
+            opacity: 0.9;
+            transition: opacity 0.3s ease;
+        }
+
+        .logo:hover {
+            opacity: 1;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 56px;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, var(--accent-animal) 0%, var(--accent-plant) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientShift 8s ease infinite;
+            background-size: 200% 200%;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: var(--text-secondary);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .subtitle span {
+            display: inline-block;
+            padding: 4px 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            font-size: 14px;
+            margin: 0 4px;
+        }
+
+        #controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+        }
+
+        select {
+            padding: 14px 28px;
+            font-size: 15px;
+            font-weight: 500;
+            font-family: 'DM Sans', sans-serif;
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            background: var(--bg-card);
+            color: var(--text-primary);
+            cursor: pointer;
+            outline: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            min-width: 250px;
+        }
+
+        select:hover {
+            border-color: var(--accent-animal);
+            box-shadow: 0 0 0 3px var(--glow-animal);
+        }
+
+        select:focus {
+            border-color: var(--accent-plant);
+            box-shadow: 0 0 0 3px var(--glow-plant);
+        }
+
+        #chart {
+            overflow-x: auto;
+            position: relative;
+        }
+
+        #chart::-webkit-scrollbar {
+            height: 10px;
+        }
+
+        #chart::-webkit-scrollbar-track {
+            background: var(--bg-card);
+            border-radius: 5px;
+        }
+
+        #chart::-webkit-scrollbar-thumb {
+            background: var(--border-color);
+            border-radius: 5px;
+        }
+
+        #chart::-webkit-scrollbar-thumb:hover {
+            background: var(--text-secondary);
+        }
+
+        .axis text {
+            font-size: 13px;
+            font-weight: 500;
+            fill: var(--text-secondary);
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .axis path,
+        .axis line {
+            stroke: var(--text-secondary);
+            stroke-width: 1px;
+            opacity: 0.3;
+        }
+
+        .section-label {
+            font-size: 20px;
+            font-weight: 700;
+            font-family: 'DM Sans', sans-serif;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            opacity: 0.35;
+        }
+
+        .section-label.animal {
+            fill: var(--accent-animal);
+        }
+
+        .section-label.plant {
+            fill: var(--accent-plant);
+        }
+
+        .circle {
+            stroke-width: 1.5px;
+            opacity: 0.8;
+            transition: opacity 0.2s ease, filter 0.2s ease, stroke-width 0.2s ease;
+            cursor: pointer;
+            filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.15));
+        }
+
+        .circle:hover {
+            opacity: 1;
+            stroke-width: 2.5px;
+            filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.25));
+        }
+
+        .circle.plant {
+            stroke: var(--accent-plant);
+        }
+
+        .circle.animal {
+            stroke: rgba(0, 0, 0, 0.2);
+        }
+
+        .tooltip {
+            position: absolute;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 20px;
+            border-radius: 12px;
+            pointer-events: none;
+            font-size: 14px;
+            z-index: 1000;
+            max-width: 320px;
+            box-shadow:
+                0 10px 30px rgba(0, 0, 0, 0.15),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .tooltip.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .tooltip strong {
+            display: block;
+            font-size: 16px;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        .tooltip .tooltip-row {
+            display: flex;
+            justify-content: space-between;
+            margin: 8px 0;
+            padding: 6px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .tooltip .tooltip-row:last-child {
+            border-bottom: none;
+        }
+
+        .tooltip .tooltip-label {
+            color: var(--text-secondary);
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .tooltip .tooltip-value {
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .legend {
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .legend-title {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            fill: var(--text-secondary);
+            margin-bottom: 12px;
+        }
+
+        .legend-item text {
+            font-size: 13px;
+            fill: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .legend-item rect,
+        .legend-item circle {
+            transition: all 0.3s ease;
+        }
+
+        .legend-item:hover rect,
+        .legend-item:hover circle {
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+        }
+
+        .divider-line {
+            stroke: var(--border-color);
+            stroke-width: 2px;
+            stroke-dasharray: 8, 4;
+            opacity: 0.6;
+        }
+
+        .stats-panel {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            padding-top: 40px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 32px;
+            font-weight: 700;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 8px;
+        }
+
+        .stat-value.animal {
+            color: var(--accent-animal);
+        }
+
+        .stat-value.plant {
+            color: var(--accent-plant);
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .footnote {
+            text-align: center;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 12px;
+            color: var(--text-secondary);
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        .sources {
+            text-align: center;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid var(--border-color);
+            font-size: 11px;
+            color: var(--text-secondary);
+            opacity: 0.8;
+        }
+
+        .sources strong {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 12px;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: var(--accent-plant);
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <header>
+            <img src="ClaimingSteaksTransparent.png" alt="Claiming Steaks Logo" class="logo">
+            <h1>Flavor Volatiles Atlas</h1>
+            <p class="subtitle" id="subtitle">
+                <span>Odour Activity Values by Chemical Class</span>
+            </p>
+            <p class="subtitle" id="subtitle-detail" style="margin-top: 8px; font-size: 13px; opacity: 0.7;">
+                OAV = Concentration ÷ Threshold • Only compounds with available concentration and threshold data are shown
+            </p>
+        </header>
+
+        <div id="controls">
+            <label for="view-selector">View Mode</label>
+            <select id="view-selector">
+                <option value="oav">OAV-Based (with thresholds)</option>
+                <option value="fingerprint">Fingerprint (presence/absence)</option>
+            </select>
+
+            <label for="meat-selector">Compare Against</label>
+            <select id="meat-selector">
+                <option value="all">All Animal Products</option>
+            </select>
+        </div>
+
+        <div id="chart"></div>
+
+        <div id="stats" class="stats-panel"></div>
+
+        <div class="footnote">
+            <a href="#" style="color: var(--accent-plant); text-decoration: none; border-bottom: 1px dashed var(--accent-plant);">Click here for more on the methodology</a>
+        </div>
+
+        <div class="sources">
+            <strong>Sources</strong>
+            Hernandez et al. (2023), Nie (2024), Fraser et al. (2013), An et al. (2020), Sohail et al. (2022), Shahidi et al. (1986)
+        </div>
+    </div>
+
+    <script>
+        // Configuration
+        const margin = { top: 80, right: 200, bottom: 120, left: 320 };
+        const width = 1400 - margin.left - margin.right;
+        const height = 900 - margin.top - margin.bottom;
+        const middleY = height / 2;
+
+        // Brand-aligned color palette - 4 main colors
+        const categoryColors = {
+            'Beef': '#9a5b2b',
+            'Pork': '#7a4721',
+            'Chicken': '#c2814b',
+            'Plant-Based': '#307d5b'
+        };
+
+        // OAV view uses specific product names, map them to category colors
+        const meatColors = {
+            'Lean Ground Beef': '#9a5b2b',
+            'Regular Ground Beef': '#7a4721',
+            'Chicken - Skin': '#c2814b',
+            'Chicken - Breast': '#d4a373',
+            'Chicken - Thighs': '#b36d3d',
+            'Silver Carp': '#8b6f5c',
+            'Pacific Whiting': '#a68968',
+            'Alaskan Pollock': '#bfa288'
+        };
+
+        const plantColor = '#307d5b';
+
+        // Create tooltip
+        const tooltip = d3.select('body')
+            .append('div')
+            .attr('class', 'tooltip');
+
+        // Seeded random number generator for deterministic positioning
+        function seededRandom(seed) {
+            const x = Math.sin(seed) * 10000;
+            return x - Math.floor(x);
+        }
+
+        // Global position cache to maintain consistent positions
+        const positionCache = new Map();
+
+        // Track current view mode
+        let currentView = 'oav';
+
+        // Load data
+        Promise.all([
+            d3.csv('App/volatiles_concentrations.csv'),
+            d3.tsv('App/volatile_fingerprint.tsv')
+        ]).then(([concentrations, fingerprint]) => {
+
+            // Create a map of compound to chemical class
+            const chemicalClassMap = new Map();
+            fingerprint.forEach(d => {
+                chemicalClassMap.set(d.Compound, d['Chemical Class']);
+            });
+
+            console.log('Total concentration records:', concentrations.length);
+            console.log('Compounds in fingerprint with thresholds:', fingerprint.filter(f => f['Threshold (µg/L)'] && f['Threshold (µg/L)'] !== '-' && f['Threshold (µg/L)'] !== '').length);
+
+            // Process data - FIXED to handle all products properly
+            const processedData = concentrations.map(d => {
+                const concentration = parseFloat(d.Concentration);
+
+                // Handle ND (not detected) values
+                if (d.Concentration === 'ND' || isNaN(concentration)) {
+                    return null;
+                }
+
+                // Determine if plant-based or meat
+                const isPlant = d['Cut/Type'] === 'Plant-based';
+
+                // Get threshold from fingerprint data
+                const fingerprintData = fingerprint.find(f => f.Compound === d.Compound);
+                let threshold = parseFloat(d.Threshold);
+
+                // If no threshold in concentration data, try fingerprint
+                if (isNaN(threshold) || threshold === 0) {
+                    if (fingerprintData && fingerprintData['Threshold (µg/L)']) {
+                        threshold = parseFloat(fingerprintData['Threshold (µg/L)']);
+                    }
+                }
+
+                // ONLY show compounds with valid thresholds - no arbitrary fallbacks
+                if (isNaN(threshold) || threshold === 0) {
+                    return null;
+                }
+
+                const oav = concentration / threshold;
+
+                // Create product label
+                let productLabel = d.Product;
+                if (d['Cut/Type'] && d['Cut/Type'] !== 'Plant-based' && d['Cut/Type'] !== 'Ground' && d['Cut/Type'] !== 'Fish') {
+                    productLabel = `${d.Product} - ${d['Cut/Type']}`;
+                }
+
+                return {
+                    compound: d.Compound,
+                    product: productLabel,
+                    concentration: concentration,
+                    threshold: threshold,
+                    oav: oav,
+                    isPlant: isPlant,
+                    chemicalClass: chemicalClassMap.get(d.Compound) || 'other',
+                    source: d.Source,
+                    unit: d.Unit || 'ng/g'
+                };
+            }).filter(d => d !== null && d.oav > 0);
+
+            console.log('Processed data (with valid thresholds):', processedData.length);
+            console.log('Plant products:', processedData.filter(d => d.isPlant).length);
+            console.log('Animal products:', processedData.filter(d => !d.isPlant).length);
+
+            // Count excluded compounds
+            const excludedCount = concentrations.filter(d => d.Concentration !== 'ND' && !isNaN(parseFloat(d.Concentration))).length - processedData.length;
+            console.log('Excluded compounds (no valid threshold):', excludedCount);
+
+            // Consolidate plant-based data by compound (average OAV values)
+            const plantDataRaw = processedData.filter(d => d.isPlant);
+            const plantDataByCompound = d3.group(plantDataRaw, d => d.compound);
+
+            const consolidatedPlantData = Array.from(plantDataByCompound, ([compound, values]) => {
+                const avgOav = d3.mean(values, d => d.oav);
+                const avgConcentration = d3.mean(values, d => d.concentration);
+                const avgThreshold = d3.mean(values, d => d.threshold);
+                const products = [...new Set(values.map(d => d.product))];
+
+                return {
+                    compound: compound,
+                    product: `Plant-Based (${products.length} products)`,
+                    products: products, // Store individual products for tooltip
+                    concentration: avgConcentration,
+                    threshold: avgThreshold,
+                    oav: avgOav,
+                    isPlant: true,
+                    chemicalClass: values[0].chemicalClass,
+                    source: 'Consolidated',
+                    unit: values[0].unit
+                };
+            });
+
+            console.log('Consolidated plant compounds:', consolidatedPlantData.length);
+
+            // Process fingerprint data for presence/absence view
+            // Group by animal type instead of individual studies
+            const productColumnMapping = [
+                { keys: ['Sohail beef', 'Shahidi beef'], label: 'Beef', isPlant: false },
+                { keys: ['Sohail pork', 'Shahidi pork'], label: 'Pork', isPlant: false },
+                { keys: ['Sohail chicken', 'Shahidi chicken'], label: 'Chicken', isPlant: false },
+                { keys: ['Impossible Burger'], label: 'Plant-Based', isPlant: true }
+            ];
+
+            const fingerprintDataRaw = [];
+            fingerprint.forEach(row => {
+                const compound = row.Compound;
+                const chemicalClass = row['Chemical Class'] || 'other';
+                const sensoryTags = row['Sensory Tags'] || '';
+                const threshold = row['Threshold (µg/L)'] || '-';
+
+                productColumnMapping.forEach(productGroup => {
+                    // Check if compound is present in ANY of the columns for this animal type
+                    const isPresent = productGroup.keys.some(key => row[key] === 'Yes');
+
+                    if (isPresent) {
+                        fingerprintDataRaw.push({
+                            compound: compound,
+                            product: productGroup.label,
+                            isPlant: productGroup.isPlant,
+                            chemicalClass: chemicalClass,
+                            sensoryTags: sensoryTags,
+                            threshold: threshold
+                        });
+                    }
+                });
+            });
+
+            console.log('Fingerprint data items (raw):', fingerprintDataRaw.length);
+
+            // Remove duplicates (same compound, same product)
+            const fingerprintMap = new Map();
+            fingerprintDataRaw.forEach(d => {
+                const key = `${d.compound}-${d.product}`;
+                if (!fingerprintMap.has(key)) {
+                    fingerprintMap.set(key, d);
+                }
+            });
+            const fingerprintData = Array.from(fingerprintMap.values());
+
+            console.log('Fingerprint data items (deduplicated):', fingerprintData.length);
+
+            // Log chemical class distribution
+            const fingerprintClassCount = {};
+            fingerprintData.forEach(d => {
+                fingerprintClassCount[d.chemicalClass] = (fingerprintClassCount[d.chemicalClass] || 0) + 1;
+            });
+            console.log('Fingerprint chemical classes:', Object.keys(fingerprintClassCount).sort());
+            console.log('Fingerprint class counts:', fingerprintClassCount);
+
+            // Check for trisulfide specifically
+            const trisulfides = fingerprintData.filter(d => d.chemicalClass === 'trisulfide');
+            console.log('Trisulfide compounds in fingerprint data:', trisulfides.length);
+            if (trisulfides.length > 0) {
+                console.log('Trisulfide examples:', trisulfides.slice(0, 3));
+            }
+
+            // Separate into plant and animal for rendering
+            const plantFingerprintData = fingerprintData.filter(d => d.isPlant);
+            const animalFingerprintData = fingerprintData.filter(d => !d.isPlant);
+
+            console.log('Plant fingerprint compounds:', plantFingerprintData.length);
+            console.log('Animal fingerprint compounds:', animalFingerprintData.length);
+
+            // Get unique meat products for selector
+            const meatProducts = [...new Set(processedData
+                .filter(d => !d.isPlant)
+                .map(d => d.product))]
+                .sort();
+
+            const selector = d3.select('#meat-selector');
+            meatProducts.forEach(product => {
+                selector.append('option')
+                    .attr('value', product)
+                    .text(product);
+            });
+
+            // Store all data globally for switching between views
+            window.chartData = {
+                oav: {
+                    animal: processedData.filter(d => !d.isPlant),
+                    plant: consolidatedPlantData
+                },
+                fingerprint: {
+                    animal: animalFingerprintData,
+                    plant: plantFingerprintData
+                }
+            };
+
+            // Initial render with consolidated plant data
+            updateView();
+
+            // Add event listener for view selector
+            d3.select('#view-selector').on('change', function() {
+                currentView = this.value;
+                updateSelectorOptions();
+                updateView();
+            });
+
+            // Add event listener for meat selector
+            selector.on('change', function() {
+                updateView();
+            });
+
+            function updateSelectorOptions() {
+                const selector = d3.select('#meat-selector');
+
+                // Clear existing options except "All"
+                selector.selectAll('option').remove();
+
+                // Add "All" option
+                selector.append('option')
+                    .attr('value', 'all')
+                    .text(currentView === 'oav' ? 'All Animal Products' : 'All Products');
+
+                if (currentView === 'oav') {
+                    // Add OAV-specific product options
+                    meatProducts.forEach(product => {
+                        selector.append('option')
+                            .attr('value', product)
+                            .text(product);
+                    });
+                } else {
+                    // Add fingerprint category options
+                    ['Beef', 'Pork', 'Chicken'].forEach(category => {
+                        selector.append('option')
+                            .attr('value', category)
+                            .text(category);
+                    });
+                }
+            }
+
+            function updateView() {
+                const selectedMeat = d3.select('#meat-selector').node().value;
+                const viewData = window.chartData[currentView];
+
+                // Update subtitle based on view
+                if (currentView === 'oav') {
+                    d3.select('#subtitle span').text('Odour Activity Values by Chemical Class');
+                    d3.select('#subtitle-detail').text('OAV = Concentration ÷ Threshold • Only compounds with available concentration and threshold data are shown');
+                } else {
+                    d3.select('#subtitle span').text('Volatile Compound Fingerprint by Chemical Class');
+                    d3.select('#subtitle-detail').text('Presence/absence data • Shows all documented flavor compounds regardless of threshold availability');
+                }
+
+                render(viewData.animal, viewData.plant, selectedMeat, currentView);
+            }
+
+        }).catch(error => {
+            console.error('Error loading data:', error);
+            d3.select('#chart').append('p')
+                .style('color', 'var(--accent-animal)')
+                .style('text-align', 'center')
+                .style('padding', '40px')
+                .text('Error loading data: ' + error.message);
+        });
+
+        function render(animalData, plantData, selectedMeat, viewMode = 'oav') {
+            // Clear previous chart
+            d3.select('#chart').selectAll('*').remove();
+
+            // Filter animal data based on selection
+            let filteredAnimalData = animalData;
+            if (selectedMeat !== 'all') {
+                filteredAnimalData = animalData.filter(d => d.product === selectedMeat);
+            }
+
+            // Combine for rendering
+            const filteredData = [...filteredAnimalData, ...plantData];
+
+            console.log('Rendering with', filteredData.length, 'items');
+            console.log('Plant items:', plantData.length);
+            console.log('Animal items:', filteredAnimalData.length);
+
+            // Group by chemical class and count compounds per class
+            const classCount = {};
+            filteredData.forEach(d => {
+                if (d.chemicalClass) {
+                    classCount[d.chemicalClass] = (classCount[d.chemicalClass] || 0) + 1;
+                }
+            });
+            console.log('Compounds per chemical class:', classCount);
+
+            // Only include classes that have at least one data point
+            const chemicalClasses = [...new Set(filteredData.map(d => d.chemicalClass))]
+                .filter(c => c && c.trim() !== '' && classCount[c] > 0)
+                .sort();
+
+            console.log('Chemical classes to display:', chemicalClasses);
+
+            // Create SVG
+            const svg = d3.select('#chart')
+                .append('svg')
+                .attr('width', width + margin.left + margin.right)
+                .attr('height', height + margin.top + margin.bottom)
+                .append('g')
+                .attr('transform', `translate(${margin.left},${margin.top})`);
+
+            // X scale for chemical classes
+            const xScale = d3.scaleBand()
+                .domain(chemicalClasses)
+                .range([0, width])
+                .padding(0.15);
+
+            // Size scale for circles
+            let sizeScale;
+            if (viewMode === 'oav') {
+                // Based on OAV for OAV view
+                const maxOAV = d3.max(filteredData, d => d.oav);
+                sizeScale = d3.scaleSqrt()
+                    .domain([0, maxOAV])
+                    .range([3, 30]);
+            } else {
+                // Uniform size for fingerprint view
+                sizeScale = () => 8; // Constant radius of 8px
+            }
+
+            // Add middle divider line with gradient
+            const gradient = svg.append('defs')
+                .append('linearGradient')
+                .attr('id', 'divider-gradient')
+                .attr('x1', '0%')
+                .attr('x2', '100%');
+
+            gradient.append('stop')
+                .attr('offset', '0%')
+                .attr('stop-color', '#9a5b2b')
+                .attr('stop-opacity', 0);
+
+            gradient.append('stop')
+                .attr('offset', '50%')
+                .attr('stop-color', '#5a534d')
+                .attr('stop-opacity', 0.5);
+
+            gradient.append('stop')
+                .attr('offset', '100%')
+                .attr('stop-color', '#307d5b')
+                .attr('stop-opacity', 0);
+
+            svg.append('line')
+                .attr('class', 'divider-line')
+                .attr('x1', 0)
+                .attr('x2', width)
+                .attr('y1', middleY)
+                .attr('y2', middleY)
+                .attr('stroke', 'url(#divider-gradient)')
+                .attr('stroke-width', 2);
+
+            // Add section labels
+            svg.append('text')
+                .attr('class', 'section-label animal')
+                .attr('x', -80)
+                .attr('y', middleY / 2)
+                .attr('text-anchor', 'end')
+                .text('Animal Products');
+
+            svg.append('text')
+                .attr('class', 'section-label plant')
+                .attr('x', -80)
+                .attr('y', middleY + middleY / 2)
+                .attr('text-anchor', 'end')
+                .text('Plant-Based');
+
+            // Add X axis
+            const xAxis = d3.axisBottom(xScale);
+            svg.append('g')
+                .attr('class', 'axis')
+                .attr('transform', `translate(0,${height})`)
+                .call(xAxis)
+                .selectAll('text')
+                .attr('transform', 'rotate(-35)')
+                .style('text-anchor', 'end')
+                .attr('dx', '-0.8em')
+                .attr('dy', '0.3em');
+
+            // Create beeswarm simulation for each chemical class
+            chemicalClasses.forEach(chemClass => {
+                const classData = filteredData.filter(d => d.chemicalClass === chemClass);
+                const plantClassData = classData.filter(d => d.isPlant);
+                const meatClassData = classData.filter(d => !d.isPlant);
+
+                // Position for this class
+                const xPos = xScale(chemClass) + xScale.bandwidth() / 2;
+
+                // Simulate beeswarm for plant data (bottom section - below middleY)
+                layoutBeeswarm(plantClassData, xPos, middleY, height, true, sizeScale, chemClass);
+
+                // Simulate beeswarm for meat data (top section - above middleY)
+                layoutBeeswarm(meatClassData, xPos, 0, middleY, false, sizeScale, chemClass);
+
+                // Debug positioning for trisulfide
+                if (chemClass === 'trisulfide') {
+                    console.log(`Trisulfide class - Plant items: ${plantClassData.length}, Animal items: ${meatClassData.length}`);
+                    console.log('Trisulfide compounds:', classData.map(d => `${d.compound} (${d.product})`));
+                }
+            });
+
+            // Verify positioning before drawing
+            const misplacedPlant = filteredData.filter(d => d.isPlant && d.y < middleY);
+            const misplacedAnimal = filteredData.filter(d => !d.isPlant && d.y > middleY);
+            if (misplacedPlant.length > 0) {
+                console.warn(`WARNING: ${misplacedPlant.length} plant items positioned above divider line!`);
+                misplacedPlant.slice(0, 3).forEach(d => console.log(`  ${d.compound}: y=${d.y}, middleY=${middleY}`));
+            }
+            if (misplacedAnimal.length > 0) {
+                console.warn(`WARNING: ${misplacedAnimal.length} animal items positioned below divider line!`);
+                misplacedAnimal.slice(0, 3).forEach(d => console.log(`  ${d.compound}: y=${d.y}, middleY=${middleY}`));
+            }
+
+            // Draw circles with staggered animation
+            const circles = svg.selectAll('.circle')
+                .data(filteredData)
+                .enter()
+                .append('circle')
+                .attr('class', d => `circle ${d.isPlant ? 'plant' : 'animal'}`)
+                .attr('cx', d => d.x)
+                .attr('cy', d => d.y)
+                .attr('r', 0)
+                .attr('fill', d => {
+                    if (viewMode === 'fingerprint') {
+                        return categoryColors[d.product] || '#9a5b2b';
+                    } else {
+                        return d.isPlant ? plantColor : (meatColors[d.product] || '#9a5b2b');
+                    }
+                })
+                .style('opacity', 0)
+                .on('mouseover', function(event, d) {
+                    // Build tooltip content based on view mode
+                    let tooltipContent = `<strong>${d.compound}</strong>`;
+
+                    // Product info
+                    if (d.isPlant && d.products) {
+                        tooltipContent += `
+                            <div class="tooltip-row">
+                                <span class="tooltip-label">Products</span>
+                                <span class="tooltip-value">${d.products.join(', ')}</span>
+                            </div>`;
+                    } else {
+                        tooltipContent += `
+                            <div class="tooltip-row">
+                                <span class="tooltip-label">Product</span>
+                                <span class="tooltip-value">${d.product}</span>
+                            </div>`;
+                    }
+
+                    // Chemical class
+                    tooltipContent += `
+                        <div class="tooltip-row">
+                            <span class="tooltip-label">Class</span>
+                            <span class="tooltip-value">${d.chemicalClass}</span>
+                        </div>`;
+
+                    if (viewMode === 'oav') {
+                        // OAV view specific info
+                        tooltipContent += `
+                            <div class="tooltip-row">
+                                <span class="tooltip-label">${d.isPlant ? 'Avg Concentration' : 'Concentration'}</span>
+                                <span class="tooltip-value">${d.concentration.toFixed(2)} ${d.unit}</span>
+                            </div>
+                            <div class="tooltip-row">
+                                <span class="tooltip-label">${d.isPlant ? 'Avg Threshold' : 'Threshold'}</span>
+                                <span class="tooltip-value">${d.threshold.toFixed(2)} µg/L</span>
+                            </div>
+                            <div class="tooltip-row">
+                                <span class="tooltip-label">${d.isPlant ? 'Avg OAV' : 'OAV'}</span>
+                                <span class="tooltip-value">${d.oav.toFixed(3)}</span>
+                            </div>`;
+                    } else {
+                        // Fingerprint view specific info
+                        if (d.sensoryTags) {
+                            tooltipContent += `
+                                <div class="tooltip-row">
+                                    <span class="tooltip-label">Sensory Profile</span>
+                                    <span class="tooltip-value">${d.sensoryTags}</span>
+                                </div>`;
+                        }
+                        if (d.threshold && d.threshold !== '-') {
+                            tooltipContent += `
+                                <div class="tooltip-row">
+                                    <span class="tooltip-label">Threshold</span>
+                                    <span class="tooltip-value">${d.threshold} µg/L</span>
+                                </div>`;
+                        }
+                    }
+
+                    tooltip.classed('show', true)
+                        .html(tooltipContent)
+                        .style('left', (event.pageX + 15) + 'px')
+                        .style('top', (event.pageY - 15) + 'px');
+                })
+                .on('mousemove', function(event) {
+                    tooltip
+                        .style('left', (event.pageX + 15) + 'px')
+                        .style('top', (event.pageY - 15) + 'px');
+                })
+                .on('mouseout', function() {
+                    tooltip.classed('show', false);
+                });
+
+            // Animate circles
+            circles.transition()
+                .duration(800)
+                .delay((d, i) => i * 2)
+                .ease(d3.easeCubicOut)
+                .attr('r', d => viewMode === 'oav' ? sizeScale(d.oav) : sizeScale())
+                .style('opacity', 0.85);
+
+            // Add legend
+            const legend = svg.append('g')
+                .attr('class', 'legend')
+                .attr('transform', `translate(${width + 30}, 0)`);
+
+            legend.append('text')
+                .attr('class', 'legend-title')
+                .attr('x', 0)
+                .attr('y', 0)
+                .text('Products');
+
+            let legendY = 25;
+
+            if (viewMode === 'fingerprint') {
+                // Simplified 4-category legend for fingerprint view
+                const categories = ['Beef', 'Pork', 'Chicken', 'Plant-Based'];
+
+                categories.forEach(category => {
+                    const item = legend.append('g')
+                        .attr('class', 'legend-item')
+                        .attr('transform', `translate(0, ${legendY})`);
+
+                    item.append('rect')
+                        .attr('x', 0)
+                        .attr('y', 0)
+                        .attr('width', 18)
+                        .attr('height', 18)
+                        .attr('rx', 3)
+                        .attr('fill', categoryColors[category]);
+
+                    item.append('text')
+                        .attr('x', 26)
+                        .attr('y', 13)
+                        .text(category);
+
+                    legendY += 30;
+                });
+            } else {
+                // OAV view legend with specific products
+                // Plant legend
+                const plantLegend = legend.append('g')
+                    .attr('class', 'legend-item')
+                    .attr('transform', `translate(0, ${legendY})`);
+
+                plantLegend.append('rect')
+                    .attr('x', 0)
+                    .attr('y', 0)
+                    .attr('width', 18)
+                    .attr('height', 18)
+                    .attr('rx', 3)
+                    .attr('fill', plantColor);
+
+                plantLegend.append('text')
+                    .attr('x', 26)
+                    .attr('y', 13)
+                    .text('Plant-Based');
+
+                legendY += 35;
+
+                // Meat legends - organized by color intensity (dark to light)
+                const colorOrder = [
+                    'Lean Ground Beef',
+                    'Regular Ground Beef',
+                    'Chicken - Thighs',
+                    'Chicken - Skin',
+                    'Chicken - Breast',
+                    'Silver Carp',
+                    'Pacific Whiting',
+                    'Alaskan Pollock'
+                ];
+
+                let meatsToShow;
+                if (selectedMeat === 'all') {
+                    // Get unique animal products from the filtered data, ordered by color intensity
+                    const existingProducts = new Set(filteredAnimalData.map(d => d.product));
+                    meatsToShow = colorOrder.filter(product => existingProducts.has(product));
+                } else {
+                    meatsToShow = [selectedMeat];
+                }
+
+                meatsToShow.forEach(product => {
+                    const color = meatColors[product] || '#9a5b2b'; // Fallback color
+                    const item = legend.append('g')
+                        .attr('class', 'legend-item')
+                        .attr('transform', `translate(0, ${legendY})`);
+
+                    item.append('rect')
+                        .attr('x', 0)
+                        .attr('y', 0)
+                        .attr('width', 18)
+                        .attr('height', 18)
+                        .attr('rx', 3)
+                        .attr('fill', color);
+
+                    item.append('text')
+                        .attr('x', 26)
+                        .attr('y', 13)
+                        .text(product);
+
+                    legendY += 30;
+                });
+            }
+
+            // Add OAV size legend (only for OAV view)
+            if (viewMode === 'oav') {
+                const maxOAV = d3.max(filteredData, d => d.oav);
+                legendY += 30;
+                legend.append('text')
+                    .attr('class', 'legend-title')
+                    .attr('x', 0)
+                    .attr('y', legendY)
+                    .text('OAV Scale');
+
+                legendY += 25;
+                const oavExamples = [0.1, 1, 10, 100].filter(v => v <= maxOAV);
+                oavExamples.forEach(oav => {
+                    const item = legend.append('g')
+                        .attr('class', 'legend-item')
+                        .attr('transform', `translate(0, ${legendY})`);
+
+                    item.append('circle')
+                        .attr('cx', 9)
+                        .attr('cy', 9)
+                        .attr('r', sizeScale(oav))
+                        .attr('fill', 'var(--text-secondary)')
+                        .attr('opacity', 0.4);
+
+                    item.append('text')
+                        .attr('x', 26)
+                        .attr('y', 13)
+                        .text(`${oav >= 1 ? oav.toFixed(0) : oav.toFixed(1)}`);
+
+                    legendY += Math.max(25, sizeScale(oav) * 2 + 10);
+                });
+            }
+
+            // Update stats
+            updateStats(filteredData, viewMode);
+        }
+
+        function layoutBeeswarm(data, centerX, minY, maxY, isBottom, sizeScale, chemClass) {
+            if (data.length === 0) return;
+
+            const bandwidth = 100;
+            const padding = 3;
+
+            // Sort by OAV descending (if available), otherwise alphabetically by compound name
+            data.sort((a, b) => {
+                if (a.oav !== undefined && b.oav !== undefined) {
+                    return b.oav - a.oav;
+                }
+                return a.compound.localeCompare(b.compound);
+            });
+
+            // Initialize positions deterministically
+            data.forEach((d, idx) => {
+                // Create a unique key for position caching
+                const posKey = `${chemClass}-${d.compound}-${isBottom}`;
+
+                // Check if we have cached position
+                if (positionCache.has(posKey)) {
+                    const cached = positionCache.get(posKey);
+                    d.x = cached.x;
+                    d.y = cached.y;
+                } else {
+                    // Use seeded random based on compound name for deterministic positioning
+                    let seed = 0;
+                    for (let i = 0; i < d.compound.length; i++) {
+                        seed += d.compound.charCodeAt(i) * (i + 1);
+                    }
+
+                    const randX = seededRandom(seed);
+                    const randY = seededRandom(seed + 1000);
+
+                    d.x = centerX + (randX - 0.5) * bandwidth;
+                    const availableHeight = maxY - minY - 100;
+                    d.y = minY + 50 + randY * availableHeight;
+
+                    // Cache the initial position
+                    positionCache.set(posKey, { x: d.x, y: d.y });
+                }
+            });
+
+            // Collision detection
+            for (let iteration = 0; iteration < 100; iteration++) {
+                data.forEach((d1, i) => {
+                    const r1 = d1.oav !== undefined ? sizeScale(d1.oav) : sizeScale();
+
+                    data.forEach((d2, j) => {
+                        if (i < j) {
+                            const r2 = d2.oav !== undefined ? sizeScale(d2.oav) : sizeScale();
+                            const dx = d2.x - d1.x;
+                            const dy = d2.y - d1.y;
+                            const dist = Math.sqrt(dx * dx + dy * dy);
+                            const minDist = r1 + r2 + padding;
+
+                            if (dist < minDist && dist > 0) {
+                                const angle = Math.atan2(dy, dx);
+                                const overlap = (minDist - dist) / 2;
+                                d2.x += Math.cos(angle) * overlap;
+                                d2.y += Math.sin(angle) * overlap;
+                                d1.x -= Math.cos(angle) * overlap;
+                                d1.y -= Math.sin(angle) * overlap;
+                            }
+                        }
+                    });
+
+                    // Keep within bounds
+                    d1.x = Math.max(centerX - bandwidth/2, Math.min(centerX + bandwidth/2, d1.x));
+                    d1.y = Math.max(minY + r1 + 5, Math.min(maxY - r1 - 5, d1.y));
+                });
+            }
+
+            // Update cache with final positions after collision resolution
+            data.forEach(d => {
+                const posKey = `${chemClass}-${d.compound}-${isBottom}`;
+                positionCache.set(posKey, { x: d.x, y: d.y });
+            });
+        }
+
+        function updateStats(data, viewMode = 'oav') {
+            const statsDiv = d3.select('#stats');
+            statsDiv.html('');
+
+            const plantData = data.filter(d => d.isPlant);
+            const animalData = data.filter(d => !d.isPlant);
+
+            let plantCount, animalCount;
+
+            if (viewMode === 'fingerprint') {
+                // For fingerprint view, count UNIQUE compounds
+                const uniquePlantCompounds = new Set(plantData.map(d => d.compound));
+                const uniqueAnimalCompounds = new Set(animalData.map(d => d.compound));
+                plantCount = uniquePlantCompounds.size;
+                animalCount = uniqueAnimalCompounds.size;
+            } else {
+                // For OAV view, count data points (may include same compound from different products)
+                plantCount = plantData.length;
+                animalCount = animalData.length;
+            }
+
+            const stats = [
+                {
+                    label: 'Plant Compounds',
+                    value: plantCount,
+                    class: 'plant'
+                },
+                {
+                    label: 'Animal Compounds',
+                    value: animalCount,
+                    class: 'animal'
+                }
+            ];
+
+            stats.forEach(stat => {
+                const div = statsDiv.append('div').attr('class', 'stat');
+                div.append('div')
+                    .attr('class', `stat-value ${stat.class}`)
+                    .text(stat.value);
+                div.append('div')
+                    .attr('class', 'stat-label')
+                    .text(stat.label);
+            });
+        }
+    </script>
+</body>
+</html>
