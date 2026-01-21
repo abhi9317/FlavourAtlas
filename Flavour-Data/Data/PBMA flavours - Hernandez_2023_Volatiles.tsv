@@ -1,0 +1,73 @@
+Category	Volatile Compound	Lean Ground Beef (ng/g)	Regular Ground Beef (ng/g)	Beyond Meat (ng/g)	Impossible (ng/g)	Third Retail Brand (ng/g)	Lean Ground beef vs Beyond	Lean Ground beef vs Impossible	Lean Ground Beef vs third brand	Regular Beef vs Third retail	Standard error of means	Recognition threshold (mg/m3)	Odour threshold (mg/m3)
+Lipid-Derived/Other (Alcohols)	1-Hexanol	3.78	6.06	12.11	4.12	11.42	3.2x	1.1x	3.0x	1.9x	3.967		
+Lipid-Derived/Other (Alcohols)	1-Octanol	9.04	11.52	17.83	43.89	13.55	2.0x	4.9x	1.5x	1.2x	4.271		
+Lipid-Derived/Other (Alcohols)	2.3-Butanediol	16.44	19.67	12.41	25.89	13.17	0.8x	1.6x	0.8x	0.7x	3.997		
+Lipid-Derived/Other (Alcohols)	Ethanol	10.7	21.01	11.46	11.97	41.14	1.1x	1.1x	3.8x	2.0x	7.085		
+Lipid-Derived/Other (Alcohols)	1-Octen-3-ol	7.19	11.32	7.11	5.88	6.1	1.0x	0.8x	0.8x	0.5x	0.93		
+Lipid-Derived/Other (Alcohols)	1-Pentanol	5.76	9.66	5.16	5.09	6.01	0.9x	0.9x	1.0x	0.6x	0.908		
+Lipid-Derived/Other (Alcohols)	1-Penten-3-ol	46	65.53	19.9	54.2	31.82	0.4x	1.2x	0.7x	0.5x	9.322		
+Lipid-Derived/Other (Aldehydes)	(E.E)-2.4-Decadienal	15.57	17.22	174.19	17.73	95.07	11.2x	1.1x	6.1x	5.5x	34.28		
+Lipid-Derived/Other (Aldehydes)	Dodecanal	18.91	16.2	59.17	17.84	59.61	3.1x	0.9x	3.2x	3.7x	16.756		
+Lipid-Derived/Other (Aldehydes)	Heptanal	9.3	20.42	26.36	7.53	13.5	2.8x	0.8x	1.5x	0.7x	2.591		
+Lipid-Derived/Other (Aldehydes)	Hexanal	39.98	75.63	197.61	103.87	136.41	4.9x	2.6x	3.4x	1.8x	23.278		
+Lipid-Derived/Other (Aldehydes)	2-Undecenal	16.8	26.67	34.83	16.78	81.79	2.1x	1.0x	4.9x	3.1x	7.513		
+Lipid-Derived/Other (Aldehydes)	Decanal	9.89	10.82	19.03	20.54	13.11	1.9x	2.1x	1.3x	1.2x	3.85		
+Lipid-Derived/Other (Aldehydes)	Pentanal	3.85	6.89	12.9	5.53	15.49	3.4x	1.4x	4.0x	2.2x	1.775		
+Lipid-Derived/Other (Aldehydes)	Octanal	11.81	22.63	26.85	14.89	17.31	2.3x	1.3x	1.5x	0.8x	3.145		
+Lipid-Derived/Other (Aldehydes)	Nonanal	30.23	48.12	69.56	35.45	56.09	2.3x	1.2x	1.9x	1.2x	8.879		
+Lipid-Derived/Other (Carboxylic acids)	Acetic acid	190.81	236.92	439.27	668.79	968.49	2.3x	3.5x	5.1x	4.1x	131.41		
+Lipid-Derived/Other (Carboxylic acids)	Octanoic acid	76.96	48.99	124.33	65.14	396.33	1.6x	0.8x	5.1x	8.1x	45.12		
+Lipid-Derived/Other (Carboxylic acids)	Heptanoic acid	14.77	14.74	13.88	14.14	15.1	0.9x	1.0x	1.0x	1.0x	0.42		
+Lipid-Derived/Other (Carboxylic acids)	Nonanoic acid	8.38	6.51	7.65	6.73	7.52	0.9x	0.8x	0.9x	1.2x	1.117		
+Lipid-Derived/Other (Carboxylic acids)	Butanoic acid	9.4	15.43	9.37	5.78	9.69	1.0x	0.6x	1.0x	0.6x	2.387		
+Lipid-Derived/Other (Esters)	Methyl propionate	10.47	14.88	4.09	11.72	5.48	0.4x	1.1x	0.5x	0.4x	2.706		
+Lipid-Derived/Other (Esters)	Methyl butyrate	4.56	6.26	5.07	157.49	23.02	1.1x	34.5x	5.0x	3.7x	34.893		
+Lipid-Derived/Other (Esters)	Methyl octanoate	2.79	2.88	3.1	2.84	3.4	1.1x	1.0x	1.2x	1.2x	0.118		
+Lipid-Derived/Other (Esters)	Methyl nonanoate	5.71	5.73	5.64	5.71	8.69	1.0x	1.0x	1.5x	1.5x	0.567		
+Lipid-Derived/Other (Esters)	Methyl hexanoate	1.53	1.82	1.27	1.12	1.31	0.8x	0.7x	0.9x	0.7x	0.234		
+Lipid-Derived/Other (Furans)	2-Pentyl furan	3.24	4.04	24.17	6.85	25.46	7.5x	2.1x	7.9x	6.3x	3.195		
+Lipid-Derived/Other (Hydrocarbons)	p-Xylene	55.95	53.18	246.45	200.66	28.51	4.4x	3.6x	0.5x	0.5x	29.375		
+Lipid-Derived/Other (Hydrocarbons)	Benzene	0.18	0.21	0.36	0.22	0.25	2.0x	1.2x	1.4x	1.2x	0.059		
+Lipid-Derived/Other (Hydrocarbons)	Decane	4.84	7.94	6.28	4.47	7.51	1.3x	0.9x	1.6x	0.9x	1.438		
+Lipid-Derived/Other (Hydrocarbons)	Styrene	2.86	2.7	3.2	2.38	2.46	1.1x	0.8x	0.9x	0.9x	0.149		
+Lipid-Derived/Other (Hydrocarbons)	Ethylbenzene	2.8	2.65	3.12	2.33	2.41	1.1x	0.8x	0.9x	0.9x	0.144		
+Lipid-Derived/Other (Hydrocarbons)	Toluene	4.37	4.89	4.67	4.22	3.81	1.1x	1.0x	0.9x	0.8x	0.456		
+Lipid-Derived/Other (Hydrocarbons)	Nonane	3.44	6.35	13.21	2.99	3.93	3.8x	0.9x	1.1x	0.6x	1.181		
+Lipid-Derived/Other (Hydrocarbons)	Tetradecane	2.17	2.66	3.71	1.81	4.64	1.7x	0.8x	2.1x	1.7x	1.111		
+Lipid-Derived/Other (Hydrocarbons)	Octane	7.04	15.81	20.8	4.59	4.94	3.0x	0.7x	0.7x	0.3x	2.429		
+Lipid-Derived/Other (Hydrocarbons)	1-Octene	2.37	5.6	2.03	1.23	2.76	0.9x	0.5x	1.2x	0.5x	0.688		
+Lipid-Derived/Other (Ketones)	2-Heptanone	4.08	6.76	21.96	4.7	14.21	5.4x	1.2x	3.5x	2.1x	2.019		
+Lipid-Derived/Other (Ketones)	2-Propanone	129.65	169.33	200.67	395.73	207.8	1.5x	3.1x	1.6x	1.2x	39.614		
+Lipid-Derived/Other (Ketones)	2-Butanone	14.32	19.34	17.75	30.33	17.91	1.2x	2.1x	1.3x	0.9x	3.589		
+Lipid-Derived/Other (Ketones)	2-Pentanone	0.27	0.32	0.27	0.3	0.25	1.0x	1.1x	0.9x	0.8x	0.035		
+Lipid-Derived/Other (Lactones)	Butyrolactone	15.54	15.97	13.37	12.77	12.7	0.9x	0.8x	0.8x	0.8x	4.664		
+Lipid-Derived/Other (Terpenes)	d-Limonene	3.35	3.44	4.61	2.92	14.96	1.4x	0.9x	4.5x	4.3x	1.376		
+Lipid-Derived/Other (Terpenes)	a-Pinene	2.57	2.53	2.45	2.38	2.89	1.0x	0.9x	1.1x	1.1x	0.131		
+Maillard (Furans)	Furfural	18.67	20.99	987.41	64.71	1093.54	52.9x	3.5x	58.6x	52.1x	138.58		
+Maillard (Furans)	2-Furanmethanol	23.19	16.25	175.73	39.18	136.85	7.6x	1.7x	5.9x	8.4x	19.45		
+Maillard (Furans)	5-Methyl furfural	6.24	5.76	24.33	6.99	21.74	3.9x	1.1x	3.5x	3.8x	2.19		
+Maillard (Furans)	2-Methyl-3-furanthiol	21.33	1.58	11.11	24.04	41.09	0.5x	1.1x	1.9x	26.0x	9.25		
+Maillard (Ketones)	2,3-Butanedione	30.15	42.01	12.79	11.84	13.95	0.4x	0.4x	0.5x	0.3x	6.35		
+Maillard (Ketones)	Acetoin	13.12	24.93	2.27	2.76	8.48	0.2x	0.2x	0.6x	0.3x	3.92		
+Maillard (Oxolanes)	2-Methyltetrahydro-3-furanone	15.08	12.02	14.5	9.7	15.95	1.0x	0.6x	1.1x	1.3x	4.11		
+Maillard (Pyrazines)	Trimethylpyrazine	2.98	3.91	7.82	9.67	15.56	2.6x	3.2x	5.2x	4.0x	1.71		
+Maillard (Pyrazines)	Methylpyrazine	12.73	10.26	30.88	38.94	24.18	2.4x	3.1x	1.9x	2.4x	5.30		
+Maillard (Pyrazines)	2,5-Dimethylpyrazine	14.46	16.97	32.37	30.92	32.09	2.2x	2.1x	2.2x	1.9x	5.20		
+Maillard (Pyrazines)	2-Ethyl-3.5/6-dimethylpyrazine	6.73	7.35	10.33	12.48	36.2	1.5x	1.9x	5.4x	4.9x	6.34		
+Maillard (Pyrroles)	2-Acetylpyrrole	169.69	141.75	559.78	306.2	725.88	3.3x	1.8x	4.3x	5.1x	132.36		
+Maillard (Strecker Aldehydes)	Methional	2.28	4.66	8.38	4.89	3.77	3.7x	2.1x	1.7x	0.8x	1.09		
+Maillard (Strecker Aldehydes)	Benzaldehyde	36.67	23.65	62.07	164.42	89.35	1.7x	4.5x	2.4x	3.8x	17.48		
+Maillard (Strecker Aldehydes)	3-Methylbutanal	15.69	16.91	16.61	16.22	16.26	1.1x	1.0x	1.0x	1.0x	1.07		
+Maillard (Strecker Aldehydes)	Butyraldehyde	6.06	6.49	6.36	7.41	6.39	1.0x	1.2x	1.1x	1.0x	0.31		
+Maillard (Strecker Aldehydes)	Phenylacetaldehyde	8.54	11.85	6.1	18.21	10.1	0.7x	2.1x	1.2x	0.9x	1.80		
+Maillard (Strecker Aldehydes)	2-Methylbutanal	18.1	23.51	12.74	20.74	15.56	0.7x	1.1x	0.9x	0.7x	1.92		
+Maillard (Strecker Aldehydes)	Acetaldehyde	86.2	116.84	41.46	73.27	58.09	0.5x	0.9x	0.7x	0.5x	27.31		
+Maillard (Sulfides)	Dimethyl disulfide	0.12	0.12	0.16	0.39	0.27	1.3x	3.3x	2.3x	2.3x	0.06		
+Maillard (Sulfides)	Diallyl sulfide	4.21	2.91	5.36	13.61	16.63	1.3x	3.2x	4.0x	5.7x	2.25		
+Maillard (Sulfides)	Dimethyl sulfide	11.74	10.98	13.46	10.21	8.8	1.1x	0.9x	0.7x	0.8x	2.02		
+Maillard (Sulfides)	Furfuryl sulfide	21.68	20.66	20.85	21.76	27.3	1.0x	1.0x	1.3x	1.3x	2.96		
+Maillard (Sulfides)	Carbon disulfide	53.96	32.46	15.59	74.23	20.58	0.3x	1.4x	0.4x	0.6x	11.51		
+Maillard (Thiols)	Methanethiol	25.27	54.48	19.17	28.82	30.68	0.8x	1.1x	1.2x	0.6x	10.10		
+Maillard (Thiophenes)	3-Methyl thiophene	2.47	2.44	2.46	4.08	2.46	1.0x	1.7x	1.0x	1.0x	0.27		
+													
+SOURCE: Hernandez et al. (2023).  GC-MS analysis, SPME extraction													

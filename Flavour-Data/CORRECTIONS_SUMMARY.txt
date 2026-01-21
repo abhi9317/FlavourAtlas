@@ -1,0 +1,93 @@
+VOLATILE FINGERPRINT CORRECTIONS SUMMARY
+========================================
+
+Date: 2026-01-20
+Original file: volatile_fingerprint_classified.tsv
+Corrected file: volatile_fingerprint_classified_corrected.tsv
+
+TOTAL CORRECTIONS: 62 compounds
+
+BREAKDOWN BY CORRECTION TYPE:
+==============================
+
+1. THIOPHENE COMPOUNDS → aromatic heterocycle (46 compounds)
+   Previously classified as: sulfide
+   Correctly classified as: aromatic heterocycle
+
+   Reason: Thiophenes are aromatic heterocyclic compounds with a 5-membered
+   ring containing one sulfur atom. They are NOT simple sulfides (R-S-R').
+
+   Examples:
+   - Thiophene
+   - 2,5-dimethylthiophene
+   - 2-methylthiophene
+   - 2-acetylthiophene
+   - Thiophene, 2-pentyl
+   - All other thiophene derivatives (40+ more)
+
+2. THIOPHENOL COMPOUNDS → thiol (4 compounds)
+   Previously classified as: sulfide
+   Correctly classified as: thiol
+
+   Reason: Thiophenols (C₆H₅-SH) are aromatic thiols, not sulfides.
+   They contain a thiol (-SH) functional group attached to a benzene ring.
+
+   Compounds corrected:
+   - Thiophenol
+   - Thiophenol, 2,6-dimethyl
+   - Thiophenol, 2-methyl
+   - Thiophenol, 2-t-butyl
+
+3. TRITHIOLANE/DITHIOLANE COMPOUNDS → cyclic polysulfide (8 compounds)
+   Previously classified as: sulfide
+   Correctly classified as: cyclic polysulfide
+
+   Reason: These are cyclic compounds containing multiple sulfur atoms
+   in the ring structure, not simple sulfides.
+
+   Compounds corrected:
+   - 1,2,4-Trithiolane, 3,5-diisobutyl
+   - 1,2,4-Trithiolane, 3,5-dimethyl
+   - 1,2,4-Trithiolane, 3-ethyl-5-methyl
+   - 1,2,4-Trithiolane, 3-isopropyl-5-methyl
+   - 1,3,4-Trithiolane, 2,5-dimethyl
+   - 1,3-Dithiolane
+   - 1,3-Dithiolane, 2-methyl
+   - P-Dithiane-2,5-Diol
+
+4. THIOACETATE/THIOPROPIONATE COMPOUNDS → thioester (4 compounds)
+   Previously classified as: sulfide
+   Correctly classified as: thioester
+
+   Reason: These compounds have the thioester functional group (R-CO-S-R'),
+   not a simple sulfide linkage.
+
+   Compounds corrected:
+   - Thioacetate, ethyl
+   - Thioacetate, methyl
+   - Thiopropionate, ethyl
+   - Thiopropionate, methyl
+
+SENSORY TAG NOTES:
+==================
+
+Many thiophene compounds retained "sulfurous" sensory tags. While thiophenes
+do contain sulfur, their aromatic nature gives them distinct sensory properties
+compared to simple sulfides. Further review of individual thiophene flavor
+profiles may be warranted.
+
+Correctly classified compounds like 2-Methyl-3-Furanthiol show more nuanced
+sensory descriptions (e.g., "meaty" without "sulfurous"), which may be more
+accurate for some of the corrected compounds as well.
+
+VERIFICATION:
+=============
+
+All corrections have been verified against chemical nomenclature standards:
+- Thiophene: C₄H₄S (aromatic heterocycle)
+- Thiophenol: C₆H₅SH (aromatic thiol)
+- Trithiolane: cyclic compound with 3 sulfur atoms
+- Thioester: R-CO-S-R' functional group
+
+The corrected file is ready for use and should provide more accurate
+chemical classifications for your flavor volatile analysis.

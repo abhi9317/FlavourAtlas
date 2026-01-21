@@ -1,0 +1,122 @@
+Based on a careful chemical review of your list, I have identified a significant number of duplicates. These fall into two categories: **Exact Duplicates** (rows repeated verbatim) and **Synonyms/Formatting Duplicates** (the same chemical listed under different names, often due to IUPAC vs. common naming or "Inverted, Name" formatting).
+
+Here is the consolidation plan.
+
+### 1. Exact Duplicates (Delete one copy)
+
+The following compounds appear twice with identical or nearly identical data. You can safely delete the extra rows.
+
+* **1-octen-3-ol** (Rows 71 & 72)
+* **1-penten-3-ol** (Rows 153 & 154)
+* **1-nonen-3-ol** (Rows 168 & 169)
+* **2-propanol** (Rows 103 & 104)
+* **benzyl alcohol** (Rows 88 & 89)
+* **ethanol** (Rows 166 & 167)
+* **hexanol** (Rows 91 & 92)
+* **pentanol** (Rows 146 & 147)
+* **3-octanol** (Rows 181 & 182)
+* **Methanol** (Rows 186 & 187)
+* **Propanol, 2-methyl** (Rows 188 & 189)
+* **2-Propanol, 2-methyl** (Rows 190 & 191)
+* **1-Butanol** (Rows 196 & 197)
+* **Butanol, 2-methyl** (Rows 198 & 199)
+* **Heptanol** (Rows 210 & 211)
+* **Octanol** (Rows 214 & 215)
+* **Phenol** (Rows 226 & 227)
+* **Phenol, 2-methyl** (Rows 228 & 229)
+* **Hexadecanoic acid** (Row 400 is "Hexadecanoic", Row 1000+ is "hexadecanoic acid")
+
+---
+
+### 2. Chemical Synonyms & Formatting Merges
+
+This is the most critical cleanup. The list contains the same compounds named differently (e.g., *Sohail* often uses common names like "2-acetylthiazole" while *Shahidi* uses inverted indexing names like "Thiazole, 2-acetyl").
+
+**Action:** Consolidate the rows below. Merge their "Yes/No" data into a single row.
+
+#### **Acids**
+
+| Name A (Common/Sohail Style) | Name B (Inverted/Shahidi Style) | **Consolidated Name** |
+| --- | --- | --- |
+| **ethanoic acid** | **Ethanoic (acetic)** | Acetic acid (Ethanoic acid) |
+| **butanoic acid** / **butyric acid** | **Butanoic** | Butanoic acid (Butyric acid) |
+| **2-methylbutanoic acid** | **Butanoic, 2-methyl** | 2-Methylbutanoic acid |
+| **3-methylbutanoic acid** | **Butanoic, 3-methyl** | 3-Methylbutanoic acid (Isovaleric acid) |
+| **pentanoic acid** | **Pentanoic** | Pentanoic acid (Valeric acid) |
+| **hexanoic acid** | **Hexanoic** | Hexanoic acid |
+| **octanoic acid** | **Octanoic** | Octanoic acid |
+| **nonanoic acid** | **Nonanoic** | Nonanoic acid |
+| **decanoic acid** | **Decanoic** | Decanoic acid |
+| **dodecanoic acid** | **Dodecanoic** | Dodecanoic acid (Lauric acid) |
+
+#### **Aldehydes**
+
+| Name A | Name B | **Consolidated Name** |
+| --- | --- | --- |
+| **ethanal** | **Ethanal (acetaldehyde)** | Acetaldehyde (Ethanal) |
+| **hexanal** | **Hexanal** | Hexanal |
+| **heptanal** | **Heptanal** | Heptanal |
+| **octanal** | **Octanal** | Octanal |
+| **nonanal** | **Nonanal** | Nonanal |
+| **decanal** | **Decanal** | Decanal |
+| **benzeneacetaldehyde** | **Ethanal, phenyl** | Phenylacetaldehyde |
+| **3-methylbutanal** | **Butanal, 3-methyl** | 3-Methylbutanal |
+| **furfural** | **Furfural (2-furaldehyde)** | Furfural |
+
+#### **Ketones**
+
+| Name A | Name B | **Consolidated Name** |
+| --- | --- | --- |
+| **2-propanone** (implied) | **2-Propanone (acetone)** | Acetone |
+| **2-butanone** | **2-Butanone** | 2-Butanone (MEK) |
+| **2,3-butanedione** | *(Often called Diacetyl)* | 2,3-Butanedione (Diacetyl) |
+| **1-phenylethanone** | **Acetophenone** | Acetophenone |
+| **2-acetylfuran** | **Furan, 2-acetyl** | 2-Acetylfuran |
+| **2-acetylthiazole** | **Thiazole, 2-acetyl** | 2-Acetylthiazole |
+
+#### **Alcohols & Phenols**
+
+| Name A | Name B | **Consolidated Name** |
+| --- | --- | --- |
+| **2-ethyl-1-hexanol** | **Hexanol, 2-ethyl** | 2-Ethyl-1-hexanol |
+| **1-octen-3-ol** | *(Duplicates noted above)* | 1-Octen-3-ol |
+| **2-pentylpyridine** | **Pyridine, 2-pentyl** | 2-Pentylpyridine |
+
+#### **Esters**
+
+| Name A | Name B | **Consolidated Name** |
+| --- | --- | --- |
+| **ethyl acetate** | **Ethanoate, ethyl** | Ethyl Acetate |
+| **ethyl hexanoate** | **Hexanoate, ethyl** | Ethyl Hexanoate |
+| **ethyl pentanoate** | **Pentanoate, ethyl** | Ethyl Pentanoate |
+| **2-methylpropyl-acetate** | **Ethanoate, isobutyl** (if present) | Isobutyl Acetate |
+
+#### **Sulfur Compounds (Important)**
+
+These are named very differently between the two styles.
+| Name A (Sohail) | Name B (Shahidi) | **Consolidated Name** |
+| :--- | :--- | :--- |
+| **methanethiol** | **Mercaptan, methyl** | Methanethiol (Methyl mercaptan) |
+| **benzenemethanethiol** | **Mercaptan, benzyl** | Benzyl mercaptan |
+| **2-furfurylthiol** | **Mercaptan, furfuryl** | Furfuryl thiol |
+| **methional** | **β-Methylmercaptopropionaldehyde** | Methional |
+| **dimethyl sulfide** | **Sulfide, dimethyl** | Dimethyl sulfide |
+| **dimethyl disulfide** | **Disulfide, dimethyl** | Dimethyl disulfide |
+| **dimethyl trisulfide** | **Trisulfide, dimethyl** | Dimethyl trisulfide |
+| **carbon disulfide** | **Disulfide, carbon** | Carbon disulfide |
+
+#### **Heterocycles**
+
+| Name A | Name B | **Consolidated Name** |
+| --- | --- | --- |
+| **2-pentylfuran** | **Furan, 2-pentyl** | 2-Pentylfuran |
+| **2-ethylfuran** | **Furan, 2-ethyl** | 2-Ethylfuran |
+| **2-butylfuran** | **Furan, 2-butyl** | 2-Butylfuran |
+| **benzothiazole** | **Thiazole, benzo** | Benzothiazole |
+| **2,5-dimethylpyrazine** | **Pyrazine, 2,5-dimethyl** | 2,5-Dimethylpyrazine |
+
+### Summary Recommendation
+
+I recommend you sort your spreadsheet alphabetically by the compound name. This will bring most of the **"Inverted, Name"** (e.g., *Furan, 2-pentyl*) rows close to their standard counterparts if you create a standardized "Common Name" column.
+
+**Data Merging Note:** In almost all cases above, the "Sohail" rows have data in columns 3-5, and the "Shahidi" rows have data in columns 6-8. Merging them will give you a complete row with no data loss.

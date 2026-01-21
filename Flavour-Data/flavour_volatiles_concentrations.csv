@@ -1,0 +1,528 @@
+Compound,Source,Product,Cut/Type,Concentration,Unit,Threshold,Threshold Unit
+1-Hexanol,Hernandez 2023,Lean Ground Beef,Ground,3.78,ng/g,,mg/m3
+1-Hexanol,Hernandez 2023,Regular Ground Beef,Ground,6.06,ng/g,,mg/m3
+1-Hexanol,Hernandez 2023,Beyond Meat,Plant-based,12.11,ng/g,,mg/m3
+1-Hexanol,Hernandez 2023,Impossible Burger,Plant-based,4.12,ng/g,,mg/m3
+1-Hexanol,Hernandez 2023,Third Retail Brand,Plant-based,11.42,ng/g,,mg/m3
+1-Octanol,Hernandez 2023,Lean Ground Beef,Ground,9.04,ng/g,,mg/m3
+1-Octanol,Hernandez 2023,Regular Ground Beef,Ground,11.52,ng/g,,mg/m3
+1-Octanol,Hernandez 2023,Beyond Meat,Plant-based,17.83,ng/g,,mg/m3
+1-Octanol,Hernandez 2023,Impossible Burger,Plant-based,43.89,ng/g,,mg/m3
+1-Octanol,Hernandez 2023,Third Retail Brand,Plant-based,13.55,ng/g,,mg/m3
+2.3-Butanediol,Hernandez 2023,Lean Ground Beef,Ground,16.44,ng/g,,mg/m3
+2.3-Butanediol,Hernandez 2023,Regular Ground Beef,Ground,19.67,ng/g,,mg/m3
+2.3-Butanediol,Hernandez 2023,Beyond Meat,Plant-based,12.41,ng/g,,mg/m3
+2.3-Butanediol,Hernandez 2023,Impossible Burger,Plant-based,25.89,ng/g,,mg/m3
+2.3-Butanediol,Hernandez 2023,Third Retail Brand,Plant-based,13.17,ng/g,,mg/m3
+Ethanol,Hernandez 2023,Lean Ground Beef,Ground,10.7,ng/g,,mg/m3
+Ethanol,Hernandez 2023,Regular Ground Beef,Ground,21.01,ng/g,,mg/m3
+Ethanol,Hernandez 2023,Beyond Meat,Plant-based,11.46,ng/g,,mg/m3
+Ethanol,Hernandez 2023,Impossible Burger,Plant-based,11.97,ng/g,,mg/m3
+Ethanol,Hernandez 2023,Third Retail Brand,Plant-based,41.14,ng/g,,mg/m3
+1-Octen-3-ol,Hernandez 2023,Lean Ground Beef,Ground,7.19,ng/g,,mg/m3
+1-Octen-3-ol,Hernandez 2023,Regular Ground Beef,Ground,11.32,ng/g,,mg/m3
+1-Octen-3-ol,Hernandez 2023,Beyond Meat,Plant-based,7.11,ng/g,,mg/m3
+1-Octen-3-ol,Hernandez 2023,Impossible Burger,Plant-based,5.88,ng/g,,mg/m3
+1-Octen-3-ol,Hernandez 2023,Third Retail Brand,Plant-based,6.1,ng/g,,mg/m3
+1-Pentanol,Hernandez 2023,Lean Ground Beef,Ground,5.76,ng/g,,mg/m3
+1-Pentanol,Hernandez 2023,Regular Ground Beef,Ground,9.66,ng/g,,mg/m3
+1-Pentanol,Hernandez 2023,Beyond Meat,Plant-based,5.16,ng/g,,mg/m3
+1-Pentanol,Hernandez 2023,Impossible Burger,Plant-based,5.09,ng/g,,mg/m3
+1-Pentanol,Hernandez 2023,Third Retail Brand,Plant-based,6.01,ng/g,,mg/m3
+1-Penten-3-ol,Hernandez 2023,Lean Ground Beef,Ground,46,ng/g,,mg/m3
+1-Penten-3-ol,Hernandez 2023,Regular Ground Beef,Ground,65.53,ng/g,,mg/m3
+1-Penten-3-ol,Hernandez 2023,Beyond Meat,Plant-based,19.9,ng/g,,mg/m3
+1-Penten-3-ol,Hernandez 2023,Impossible Burger,Plant-based,54.2,ng/g,,mg/m3
+1-Penten-3-ol,Hernandez 2023,Third Retail Brand,Plant-based,31.82,ng/g,,mg/m3
+(E.E)-2.4-Decadienal,Hernandez 2023,Lean Ground Beef,Ground,15.57,ng/g,,mg/m3
+(E.E)-2.4-Decadienal,Hernandez 2023,Regular Ground Beef,Ground,17.22,ng/g,,mg/m3
+(E.E)-2.4-Decadienal,Hernandez 2023,Beyond Meat,Plant-based,174.19,ng/g,,mg/m3
+(E.E)-2.4-Decadienal,Hernandez 2023,Impossible Burger,Plant-based,17.73,ng/g,,mg/m3
+(E.E)-2.4-Decadienal,Hernandez 2023,Third Retail Brand,Plant-based,95.07,ng/g,,mg/m3
+Dodecanal,Hernandez 2023,Lean Ground Beef,Ground,18.91,ng/g,,mg/m3
+Dodecanal,Hernandez 2023,Regular Ground Beef,Ground,16.2,ng/g,,mg/m3
+Dodecanal,Hernandez 2023,Beyond Meat,Plant-based,59.17,ng/g,,mg/m3
+Dodecanal,Hernandez 2023,Impossible Burger,Plant-based,17.84,ng/g,,mg/m3
+Dodecanal,Hernandez 2023,Third Retail Brand,Plant-based,59.61,ng/g,,mg/m3
+Heptanal,Hernandez 2023,Lean Ground Beef,Ground,9.3,ng/g,,mg/m3
+Heptanal,Hernandez 2023,Regular Ground Beef,Ground,20.42,ng/g,,mg/m3
+Heptanal,Hernandez 2023,Beyond Meat,Plant-based,26.36,ng/g,,mg/m3
+Heptanal,Hernandez 2023,Impossible Burger,Plant-based,7.53,ng/g,,mg/m3
+Heptanal,Hernandez 2023,Third Retail Brand,Plant-based,13.5,ng/g,,mg/m3
+Hexanal,Hernandez 2023,Lean Ground Beef,Ground,39.98,ng/g,,mg/m3
+Hexanal,Hernandez 2023,Regular Ground Beef,Ground,75.63,ng/g,,mg/m3
+Hexanal,Hernandez 2023,Beyond Meat,Plant-based,197.61,ng/g,,mg/m3
+Hexanal,Hernandez 2023,Impossible Burger,Plant-based,103.87,ng/g,,mg/m3
+Hexanal,Hernandez 2023,Third Retail Brand,Plant-based,136.41,ng/g,,mg/m3
+2-Undecenal,Hernandez 2023,Lean Ground Beef,Ground,16.8,ng/g,,mg/m3
+2-Undecenal,Hernandez 2023,Regular Ground Beef,Ground,26.67,ng/g,,mg/m3
+2-Undecenal,Hernandez 2023,Beyond Meat,Plant-based,34.83,ng/g,,mg/m3
+2-Undecenal,Hernandez 2023,Impossible Burger,Plant-based,16.78,ng/g,,mg/m3
+2-Undecenal,Hernandez 2023,Third Retail Brand,Plant-based,81.79,ng/g,,mg/m3
+Decanal,Hernandez 2023,Lean Ground Beef,Ground,9.89,ng/g,,mg/m3
+Decanal,Hernandez 2023,Regular Ground Beef,Ground,10.82,ng/g,,mg/m3
+Decanal,Hernandez 2023,Beyond Meat,Plant-based,19.03,ng/g,,mg/m3
+Decanal,Hernandez 2023,Impossible Burger,Plant-based,20.54,ng/g,,mg/m3
+Decanal,Hernandez 2023,Third Retail Brand,Plant-based,13.11,ng/g,,mg/m3
+Pentanal,Hernandez 2023,Lean Ground Beef,Ground,3.85,ng/g,,mg/m3
+Pentanal,Hernandez 2023,Regular Ground Beef,Ground,6.89,ng/g,,mg/m3
+Pentanal,Hernandez 2023,Beyond Meat,Plant-based,12.9,ng/g,,mg/m3
+Pentanal,Hernandez 2023,Impossible Burger,Plant-based,5.53,ng/g,,mg/m3
+Pentanal,Hernandez 2023,Third Retail Brand,Plant-based,15.49,ng/g,,mg/m3
+Octanal,Hernandez 2023,Lean Ground Beef,Ground,11.81,ng/g,,mg/m3
+Octanal,Hernandez 2023,Regular Ground Beef,Ground,22.63,ng/g,,mg/m3
+Octanal,Hernandez 2023,Beyond Meat,Plant-based,26.85,ng/g,,mg/m3
+Octanal,Hernandez 2023,Impossible Burger,Plant-based,14.89,ng/g,,mg/m3
+Octanal,Hernandez 2023,Third Retail Brand,Plant-based,17.31,ng/g,,mg/m3
+Nonanal,Hernandez 2023,Lean Ground Beef,Ground,30.23,ng/g,,mg/m3
+Nonanal,Hernandez 2023,Regular Ground Beef,Ground,48.12,ng/g,,mg/m3
+Nonanal,Hernandez 2023,Beyond Meat,Plant-based,69.56,ng/g,,mg/m3
+Nonanal,Hernandez 2023,Impossible Burger,Plant-based,35.45,ng/g,,mg/m3
+Nonanal,Hernandez 2023,Third Retail Brand,Plant-based,56.09,ng/g,,mg/m3
+Acetic acid,Hernandez 2023,Lean Ground Beef,Ground,190.81,ng/g,,mg/m3
+Acetic acid,Hernandez 2023,Regular Ground Beef,Ground,236.92,ng/g,,mg/m3
+Acetic acid,Hernandez 2023,Beyond Meat,Plant-based,439.27,ng/g,,mg/m3
+Acetic acid,Hernandez 2023,Impossible Burger,Plant-based,668.79,ng/g,,mg/m3
+Acetic acid,Hernandez 2023,Third Retail Brand,Plant-based,968.49,ng/g,,mg/m3
+Octanoic acid,Hernandez 2023,Lean Ground Beef,Ground,76.96,ng/g,,mg/m3
+Octanoic acid,Hernandez 2023,Regular Ground Beef,Ground,48.99,ng/g,,mg/m3
+Octanoic acid,Hernandez 2023,Beyond Meat,Plant-based,124.33,ng/g,,mg/m3
+Octanoic acid,Hernandez 2023,Impossible Burger,Plant-based,65.14,ng/g,,mg/m3
+Octanoic acid,Hernandez 2023,Third Retail Brand,Plant-based,396.33,ng/g,,mg/m3
+Heptanoic acid,Hernandez 2023,Lean Ground Beef,Ground,14.77,ng/g,,mg/m3
+Heptanoic acid,Hernandez 2023,Regular Ground Beef,Ground,14.74,ng/g,,mg/m3
+Heptanoic acid,Hernandez 2023,Beyond Meat,Plant-based,13.88,ng/g,,mg/m3
+Heptanoic acid,Hernandez 2023,Impossible Burger,Plant-based,14.14,ng/g,,mg/m3
+Heptanoic acid,Hernandez 2023,Third Retail Brand,Plant-based,15.1,ng/g,,mg/m3
+Nonanoic acid,Hernandez 2023,Lean Ground Beef,Ground,8.38,ng/g,,mg/m3
+Nonanoic acid,Hernandez 2023,Regular Ground Beef,Ground,6.51,ng/g,,mg/m3
+Nonanoic acid,Hernandez 2023,Beyond Meat,Plant-based,7.65,ng/g,,mg/m3
+Nonanoic acid,Hernandez 2023,Impossible Burger,Plant-based,6.73,ng/g,,mg/m3
+Nonanoic acid,Hernandez 2023,Third Retail Brand,Plant-based,7.52,ng/g,,mg/m3
+Butanoic acid,Hernandez 2023,Lean Ground Beef,Ground,9.4,ng/g,,mg/m3
+Butanoic acid,Hernandez 2023,Regular Ground Beef,Ground,15.43,ng/g,,mg/m3
+Butanoic acid,Hernandez 2023,Beyond Meat,Plant-based,9.37,ng/g,,mg/m3
+Butanoic acid,Hernandez 2023,Impossible Burger,Plant-based,5.78,ng/g,,mg/m3
+Butanoic acid,Hernandez 2023,Third Retail Brand,Plant-based,9.69,ng/g,,mg/m3
+Methyl propionate,Hernandez 2023,Lean Ground Beef,Ground,10.47,ng/g,,mg/m3
+Methyl propionate,Hernandez 2023,Regular Ground Beef,Ground,14.88,ng/g,,mg/m3
+Methyl propionate,Hernandez 2023,Beyond Meat,Plant-based,4.09,ng/g,,mg/m3
+Methyl propionate,Hernandez 2023,Impossible Burger,Plant-based,11.72,ng/g,,mg/m3
+Methyl propionate,Hernandez 2023,Third Retail Brand,Plant-based,5.48,ng/g,,mg/m3
+Methyl butyrate,Hernandez 2023,Lean Ground Beef,Ground,4.56,ng/g,,mg/m3
+Methyl butyrate,Hernandez 2023,Regular Ground Beef,Ground,6.26,ng/g,,mg/m3
+Methyl butyrate,Hernandez 2023,Beyond Meat,Plant-based,5.07,ng/g,,mg/m3
+Methyl butyrate,Hernandez 2023,Impossible Burger,Plant-based,157.49,ng/g,,mg/m3
+Methyl butyrate,Hernandez 2023,Third Retail Brand,Plant-based,23.02,ng/g,,mg/m3
+Methyl octanoate,Hernandez 2023,Lean Ground Beef,Ground,2.79,ng/g,,mg/m3
+Methyl octanoate,Hernandez 2023,Regular Ground Beef,Ground,2.88,ng/g,,mg/m3
+Methyl octanoate,Hernandez 2023,Beyond Meat,Plant-based,3.1,ng/g,,mg/m3
+Methyl octanoate,Hernandez 2023,Impossible Burger,Plant-based,2.84,ng/g,,mg/m3
+Methyl octanoate,Hernandez 2023,Third Retail Brand,Plant-based,3.4,ng/g,,mg/m3
+Methyl nonanoate,Hernandez 2023,Lean Ground Beef,Ground,5.71,ng/g,,mg/m3
+Methyl nonanoate,Hernandez 2023,Regular Ground Beef,Ground,5.73,ng/g,,mg/m3
+Methyl nonanoate,Hernandez 2023,Beyond Meat,Plant-based,5.64,ng/g,,mg/m3
+Methyl nonanoate,Hernandez 2023,Impossible Burger,Plant-based,5.71,ng/g,,mg/m3
+Methyl nonanoate,Hernandez 2023,Third Retail Brand,Plant-based,8.69,ng/g,,mg/m3
+Methyl hexanoate,Hernandez 2023,Lean Ground Beef,Ground,1.53,ng/g,,mg/m3
+Methyl hexanoate,Hernandez 2023,Regular Ground Beef,Ground,1.82,ng/g,,mg/m3
+Methyl hexanoate,Hernandez 2023,Beyond Meat,Plant-based,1.27,ng/g,,mg/m3
+Methyl hexanoate,Hernandez 2023,Impossible Burger,Plant-based,1.12,ng/g,,mg/m3
+Methyl hexanoate,Hernandez 2023,Third Retail Brand,Plant-based,1.31,ng/g,,mg/m3
+2-Pentylfuran,Hernandez 2023,Lean Ground Beef,Ground,3.24,ng/g,,mg/m3
+2-Pentylfuran,Hernandez 2023,Regular Ground Beef,Ground,4.04,ng/g,,mg/m3
+2-Pentylfuran,Hernandez 2023,Beyond Meat,Plant-based,24.17,ng/g,,mg/m3
+2-Pentylfuran,Hernandez 2023,Impossible Burger,Plant-based,6.85,ng/g,,mg/m3
+2-Pentylfuran,Hernandez 2023,Third Retail Brand,Plant-based,25.46,ng/g,,mg/m3
+p-Xylene,Hernandez 2023,Lean Ground Beef,Ground,55.95,ng/g,,mg/m3
+p-Xylene,Hernandez 2023,Regular Ground Beef,Ground,53.18,ng/g,,mg/m3
+p-Xylene,Hernandez 2023,Beyond Meat,Plant-based,246.45,ng/g,,mg/m3
+p-Xylene,Hernandez 2023,Impossible Burger,Plant-based,200.66,ng/g,,mg/m3
+p-Xylene,Hernandez 2023,Third Retail Brand,Plant-based,28.51,ng/g,,mg/m3
+Benzene,Hernandez 2023,Lean Ground Beef,Ground,0.18,ng/g,,mg/m3
+Benzene,Hernandez 2023,Regular Ground Beef,Ground,0.21,ng/g,,mg/m3
+Benzene,Hernandez 2023,Beyond Meat,Plant-based,0.36,ng/g,,mg/m3
+Benzene,Hernandez 2023,Impossible Burger,Plant-based,0.22,ng/g,,mg/m3
+Benzene,Hernandez 2023,Third Retail Brand,Plant-based,0.25,ng/g,,mg/m3
+Decane,Hernandez 2023,Lean Ground Beef,Ground,4.84,ng/g,,mg/m3
+Decane,Hernandez 2023,Regular Ground Beef,Ground,7.94,ng/g,,mg/m3
+Decane,Hernandez 2023,Beyond Meat,Plant-based,6.28,ng/g,,mg/m3
+Decane,Hernandez 2023,Impossible Burger,Plant-based,4.47,ng/g,,mg/m3
+Decane,Hernandez 2023,Third Retail Brand,Plant-based,7.51,ng/g,,mg/m3
+Styrene,Hernandez 2023,Lean Ground Beef,Ground,2.86,ng/g,,mg/m3
+Styrene,Hernandez 2023,Regular Ground Beef,Ground,2.7,ng/g,,mg/m3
+Styrene,Hernandez 2023,Beyond Meat,Plant-based,3.2,ng/g,,mg/m3
+Styrene,Hernandez 2023,Impossible Burger,Plant-based,2.38,ng/g,,mg/m3
+Styrene,Hernandez 2023,Third Retail Brand,Plant-based,2.46,ng/g,,mg/m3
+Ethylbenzene,Hernandez 2023,Lean Ground Beef,Ground,2.8,ng/g,,mg/m3
+Ethylbenzene,Hernandez 2023,Regular Ground Beef,Ground,2.65,ng/g,,mg/m3
+Ethylbenzene,Hernandez 2023,Beyond Meat,Plant-based,3.12,ng/g,,mg/m3
+Ethylbenzene,Hernandez 2023,Impossible Burger,Plant-based,2.33,ng/g,,mg/m3
+Ethylbenzene,Hernandez 2023,Third Retail Brand,Plant-based,2.41,ng/g,,mg/m3
+Toluene,Hernandez 2023,Lean Ground Beef,Ground,4.37,ng/g,,mg/m3
+Toluene,Hernandez 2023,Regular Ground Beef,Ground,4.89,ng/g,,mg/m3
+Toluene,Hernandez 2023,Beyond Meat,Plant-based,4.67,ng/g,,mg/m3
+Toluene,Hernandez 2023,Impossible Burger,Plant-based,4.22,ng/g,,mg/m3
+Toluene,Hernandez 2023,Third Retail Brand,Plant-based,3.81,ng/g,,mg/m3
+Nonane,Hernandez 2023,Lean Ground Beef,Ground,3.44,ng/g,,mg/m3
+Nonane,Hernandez 2023,Regular Ground Beef,Ground,6.35,ng/g,,mg/m3
+Nonane,Hernandez 2023,Beyond Meat,Plant-based,13.21,ng/g,,mg/m3
+Nonane,Hernandez 2023,Impossible Burger,Plant-based,2.99,ng/g,,mg/m3
+Nonane,Hernandez 2023,Third Retail Brand,Plant-based,3.93,ng/g,,mg/m3
+Tetradecane,Hernandez 2023,Lean Ground Beef,Ground,2.17,ng/g,,mg/m3
+Tetradecane,Hernandez 2023,Regular Ground Beef,Ground,2.66,ng/g,,mg/m3
+Tetradecane,Hernandez 2023,Beyond Meat,Plant-based,3.71,ng/g,,mg/m3
+Tetradecane,Hernandez 2023,Impossible Burger,Plant-based,1.81,ng/g,,mg/m3
+Tetradecane,Hernandez 2023,Third Retail Brand,Plant-based,4.64,ng/g,,mg/m3
+Octane,Hernandez 2023,Lean Ground Beef,Ground,7.04,ng/g,,mg/m3
+Octane,Hernandez 2023,Regular Ground Beef,Ground,15.81,ng/g,,mg/m3
+Octane,Hernandez 2023,Beyond Meat,Plant-based,20.8,ng/g,,mg/m3
+Octane,Hernandez 2023,Impossible Burger,Plant-based,4.59,ng/g,,mg/m3
+Octane,Hernandez 2023,Third Retail Brand,Plant-based,4.94,ng/g,,mg/m3
+1-Octene,Hernandez 2023,Lean Ground Beef,Ground,2.37,ng/g,,mg/m3
+1-Octene,Hernandez 2023,Regular Ground Beef,Ground,5.6,ng/g,,mg/m3
+1-Octene,Hernandez 2023,Beyond Meat,Plant-based,2.03,ng/g,,mg/m3
+1-Octene,Hernandez 2023,Impossible Burger,Plant-based,1.23,ng/g,,mg/m3
+1-Octene,Hernandez 2023,Third Retail Brand,Plant-based,2.76,ng/g,,mg/m3
+2-Heptanone,Hernandez 2023,Lean Ground Beef,Ground,4.08,ng/g,,mg/m3
+2-Heptanone,Hernandez 2023,Regular Ground Beef,Ground,6.76,ng/g,,mg/m3
+2-Heptanone,Hernandez 2023,Beyond Meat,Plant-based,21.96,ng/g,,mg/m3
+2-Heptanone,Hernandez 2023,Impossible Burger,Plant-based,4.7,ng/g,,mg/m3
+2-Heptanone,Hernandez 2023,Third Retail Brand,Plant-based,14.21,ng/g,,mg/m3
+Acetone,Hernandez 2023,Lean Ground Beef,Ground,129.65,ng/g,,mg/m3
+Acetone,Hernandez 2023,Regular Ground Beef,Ground,169.33,ng/g,,mg/m3
+Acetone,Hernandez 2023,Beyond Meat,Plant-based,200.67,ng/g,,mg/m3
+Acetone,Hernandez 2023,Impossible Burger,Plant-based,395.73,ng/g,,mg/m3
+Acetone,Hernandez 2023,Third Retail Brand,Plant-based,207.8,ng/g,,mg/m3
+2-Butanone (MEK),Hernandez 2023,Lean Ground Beef,Ground,14.32,ng/g,,mg/m3
+2-Butanone (MEK),Hernandez 2023,Regular Ground Beef,Ground,19.34,ng/g,,mg/m3
+2-Butanone (MEK),Hernandez 2023,Beyond Meat,Plant-based,17.75,ng/g,,mg/m3
+2-Butanone (MEK),Hernandez 2023,Impossible Burger,Plant-based,30.33,ng/g,,mg/m3
+2-Butanone (MEK),Hernandez 2023,Third Retail Brand,Plant-based,17.91,ng/g,,mg/m3
+2-Pentanone,Hernandez 2023,Lean Ground Beef,Ground,0.27,ng/g,,mg/m3
+2-Pentanone,Hernandez 2023,Regular Ground Beef,Ground,0.32,ng/g,,mg/m3
+2-Pentanone,Hernandez 2023,Beyond Meat,Plant-based,0.27,ng/g,,mg/m3
+2-Pentanone,Hernandez 2023,Impossible Burger,Plant-based,0.3,ng/g,,mg/m3
+2-Pentanone,Hernandez 2023,Third Retail Brand,Plant-based,0.25,ng/g,,mg/m3
+Butyrolactone,Hernandez 2023,Lean Ground Beef,Ground,15.54,ng/g,,mg/m3
+Butyrolactone,Hernandez 2023,Regular Ground Beef,Ground,15.97,ng/g,,mg/m3
+Butyrolactone,Hernandez 2023,Beyond Meat,Plant-based,13.37,ng/g,,mg/m3
+Butyrolactone,Hernandez 2023,Impossible Burger,Plant-based,12.77,ng/g,,mg/m3
+Butyrolactone,Hernandez 2023,Third Retail Brand,Plant-based,12.7,ng/g,,mg/m3
+d-Limonene,Hernandez 2023,Lean Ground Beef,Ground,3.35,ng/g,,mg/m3
+d-Limonene,Hernandez 2023,Regular Ground Beef,Ground,3.44,ng/g,,mg/m3
+d-Limonene,Hernandez 2023,Beyond Meat,Plant-based,4.61,ng/g,,mg/m3
+d-Limonene,Hernandez 2023,Impossible Burger,Plant-based,2.92,ng/g,,mg/m3
+d-Limonene,Hernandez 2023,Third Retail Brand,Plant-based,14.96,ng/g,,mg/m3
+a-Pinene,Hernandez 2023,Lean Ground Beef,Ground,2.57,ng/g,,mg/m3
+a-Pinene,Hernandez 2023,Regular Ground Beef,Ground,2.53,ng/g,,mg/m3
+a-Pinene,Hernandez 2023,Beyond Meat,Plant-based,2.45,ng/g,,mg/m3
+a-Pinene,Hernandez 2023,Impossible Burger,Plant-based,2.38,ng/g,,mg/m3
+a-Pinene,Hernandez 2023,Third Retail Brand,Plant-based,2.89,ng/g,,mg/m3
+Furfural,Hernandez 2023,Lean Ground Beef,Ground,18.67,ng/g,,mg/m3
+Furfural,Hernandez 2023,Regular Ground Beef,Ground,20.99,ng/g,,mg/m3
+Furfural,Hernandez 2023,Beyond Meat,Plant-based,987.41,ng/g,,mg/m3
+Furfural,Hernandez 2023,Impossible Burger,Plant-based,64.71,ng/g,,mg/m3
+Furfural,Hernandez 2023,Third Retail Brand,Plant-based,1093.54,ng/g,,mg/m3
+2-Furanmethanol,Hernandez 2023,Lean Ground Beef,Ground,23.19,ng/g,,mg/m3
+2-Furanmethanol,Hernandez 2023,Regular Ground Beef,Ground,16.25,ng/g,,mg/m3
+2-Furanmethanol,Hernandez 2023,Beyond Meat,Plant-based,175.73,ng/g,,mg/m3
+2-Furanmethanol,Hernandez 2023,Impossible Burger,Plant-based,39.18,ng/g,,mg/m3
+2-Furanmethanol,Hernandez 2023,Third Retail Brand,Plant-based,136.85,ng/g,,mg/m3
+5-Methyl furfural,Hernandez 2023,Lean Ground Beef,Ground,6.24,ng/g,,mg/m3
+5-Methyl furfural,Hernandez 2023,Regular Ground Beef,Ground,5.76,ng/g,,mg/m3
+5-Methyl furfural,Hernandez 2023,Beyond Meat,Plant-based,24.33,ng/g,,mg/m3
+5-Methyl furfural,Hernandez 2023,Impossible Burger,Plant-based,6.99,ng/g,,mg/m3
+5-Methyl furfural,Hernandez 2023,Third Retail Brand,Plant-based,21.74,ng/g,,mg/m3
+2-Methyl-3-furanthiol,Hernandez 2023,Lean Ground Beef,Ground,21.33,ng/g,,mg/m3
+2-Methyl-3-furanthiol,Hernandez 2023,Regular Ground Beef,Ground,1.58,ng/g,,mg/m3
+2-Methyl-3-furanthiol,Hernandez 2023,Beyond Meat,Plant-based,11.11,ng/g,,mg/m3
+2-Methyl-3-furanthiol,Hernandez 2023,Impossible Burger,Plant-based,24.04,ng/g,,mg/m3
+2-Methyl-3-furanthiol,Hernandez 2023,Third Retail Brand,Plant-based,41.09,ng/g,,mg/m3
+"2,3-Butanedione (Diacetyl)",Hernandez 2023,Lean Ground Beef,Ground,30.15,ng/g,,mg/m3
+"2,3-Butanedione (Diacetyl)",Hernandez 2023,Regular Ground Beef,Ground,42.01,ng/g,,mg/m3
+"2,3-Butanedione (Diacetyl)",Hernandez 2023,Beyond Meat,Plant-based,12.79,ng/g,,mg/m3
+"2,3-Butanedione (Diacetyl)",Hernandez 2023,Impossible Burger,Plant-based,11.84,ng/g,,mg/m3
+"2,3-Butanedione (Diacetyl)",Hernandez 2023,Third Retail Brand,Plant-based,13.95,ng/g,,mg/m3
+Acetoin,Hernandez 2023,Lean Ground Beef,Ground,13.12,ng/g,,mg/m3
+Acetoin,Hernandez 2023,Regular Ground Beef,Ground,24.93,ng/g,,mg/m3
+Acetoin,Hernandez 2023,Beyond Meat,Plant-based,2.27,ng/g,,mg/m3
+Acetoin,Hernandez 2023,Impossible Burger,Plant-based,2.76,ng/g,,mg/m3
+Acetoin,Hernandez 2023,Third Retail Brand,Plant-based,8.48,ng/g,,mg/m3
+2-Methyltetrahydro-3-furanone,Hernandez 2023,Lean Ground Beef,Ground,15.08,ng/g,,mg/m3
+2-Methyltetrahydro-3-furanone,Hernandez 2023,Regular Ground Beef,Ground,12.02,ng/g,,mg/m3
+2-Methyltetrahydro-3-furanone,Hernandez 2023,Beyond Meat,Plant-based,14.5,ng/g,,mg/m3
+2-Methyltetrahydro-3-furanone,Hernandez 2023,Impossible Burger,Plant-based,9.7,ng/g,,mg/m3
+2-Methyltetrahydro-3-furanone,Hernandez 2023,Third Retail Brand,Plant-based,15.95,ng/g,,mg/m3
+Trimethylpyrazine,Hernandez 2023,Lean Ground Beef,Ground,2.98,ng/g,,mg/m3
+Trimethylpyrazine,Hernandez 2023,Regular Ground Beef,Ground,3.91,ng/g,,mg/m3
+Trimethylpyrazine,Hernandez 2023,Beyond Meat,Plant-based,7.82,ng/g,,mg/m3
+Trimethylpyrazine,Hernandez 2023,Impossible Burger,Plant-based,9.67,ng/g,,mg/m3
+Trimethylpyrazine,Hernandez 2023,Third Retail Brand,Plant-based,15.56,ng/g,,mg/m3
+Methylpyrazine,Hernandez 2023,Lean Ground Beef,Ground,12.73,ng/g,,mg/m3
+Methylpyrazine,Hernandez 2023,Regular Ground Beef,Ground,10.26,ng/g,,mg/m3
+Methylpyrazine,Hernandez 2023,Beyond Meat,Plant-based,30.88,ng/g,,mg/m3
+Methylpyrazine,Hernandez 2023,Impossible Burger,Plant-based,38.94,ng/g,,mg/m3
+Methylpyrazine,Hernandez 2023,Third Retail Brand,Plant-based,24.18,ng/g,,mg/m3
+"2,5-Dimethylpyrazine",Hernandez 2023,Lean Ground Beef,Ground,14.46,ng/g,,mg/m3
+"2,5-Dimethylpyrazine",Hernandez 2023,Regular Ground Beef,Ground,16.97,ng/g,,mg/m3
+"2,5-Dimethylpyrazine",Hernandez 2023,Beyond Meat,Plant-based,32.37,ng/g,,mg/m3
+"2,5-Dimethylpyrazine",Hernandez 2023,Impossible Burger,Plant-based,30.92,ng/g,,mg/m3
+"2,5-Dimethylpyrazine",Hernandez 2023,Third Retail Brand,Plant-based,32.09,ng/g,,mg/m3
+2-Ethyl-3.5/6-dimethylpyrazine,Hernandez 2023,Lean Ground Beef,Ground,6.73,ng/g,,mg/m3
+2-Ethyl-3.5/6-dimethylpyrazine,Hernandez 2023,Regular Ground Beef,Ground,7.35,ng/g,,mg/m3
+2-Ethyl-3.5/6-dimethylpyrazine,Hernandez 2023,Beyond Meat,Plant-based,10.33,ng/g,,mg/m3
+2-Ethyl-3.5/6-dimethylpyrazine,Hernandez 2023,Impossible Burger,Plant-based,12.48,ng/g,,mg/m3
+2-Ethyl-3.5/6-dimethylpyrazine,Hernandez 2023,Third Retail Brand,Plant-based,36.2,ng/g,,mg/m3
+2-Acetylpyrrole,Hernandez 2023,Lean Ground Beef,Ground,169.69,ng/g,,mg/m3
+2-Acetylpyrrole,Hernandez 2023,Regular Ground Beef,Ground,141.75,ng/g,,mg/m3
+2-Acetylpyrrole,Hernandez 2023,Beyond Meat,Plant-based,559.78,ng/g,,mg/m3
+2-Acetylpyrrole,Hernandez 2023,Impossible Burger,Plant-based,306.2,ng/g,,mg/m3
+2-Acetylpyrrole,Hernandez 2023,Third Retail Brand,Plant-based,725.88,ng/g,,mg/m3
+Methional,Hernandez 2023,Lean Ground Beef,Ground,2.28,ng/g,,mg/m3
+Methional,Hernandez 2023,Regular Ground Beef,Ground,4.66,ng/g,,mg/m3
+Methional,Hernandez 2023,Beyond Meat,Plant-based,8.38,ng/g,,mg/m3
+Methional,Hernandez 2023,Impossible Burger,Plant-based,4.89,ng/g,,mg/m3
+Methional,Hernandez 2023,Third Retail Brand,Plant-based,3.77,ng/g,,mg/m3
+Benzaldehyde,Hernandez 2023,Lean Ground Beef,Ground,36.67,ng/g,,mg/m3
+Benzaldehyde,Hernandez 2023,Regular Ground Beef,Ground,23.65,ng/g,,mg/m3
+Benzaldehyde,Hernandez 2023,Beyond Meat,Plant-based,62.07,ng/g,,mg/m3
+Benzaldehyde,Hernandez 2023,Impossible Burger,Plant-based,164.42,ng/g,,mg/m3
+Benzaldehyde,Hernandez 2023,Third Retail Brand,Plant-based,89.35,ng/g,,mg/m3
+3-Methylbutanal,Hernandez 2023,Lean Ground Beef,Ground,15.69,ng/g,,mg/m3
+3-Methylbutanal,Hernandez 2023,Regular Ground Beef,Ground,16.91,ng/g,,mg/m3
+3-Methylbutanal,Hernandez 2023,Beyond Meat,Plant-based,16.61,ng/g,,mg/m3
+3-Methylbutanal,Hernandez 2023,Impossible Burger,Plant-based,16.22,ng/g,,mg/m3
+3-Methylbutanal,Hernandez 2023,Third Retail Brand,Plant-based,16.26,ng/g,,mg/m3
+Butyraldehyde,Hernandez 2023,Lean Ground Beef,Ground,6.06,ng/g,,mg/m3
+Butyraldehyde,Hernandez 2023,Regular Ground Beef,Ground,6.49,ng/g,,mg/m3
+Butyraldehyde,Hernandez 2023,Beyond Meat,Plant-based,6.36,ng/g,,mg/m3
+Butyraldehyde,Hernandez 2023,Impossible Burger,Plant-based,7.41,ng/g,,mg/m3
+Butyraldehyde,Hernandez 2023,Third Retail Brand,Plant-based,6.39,ng/g,,mg/m3
+Phenylacetaldehyde,Hernandez 2023,Lean Ground Beef,Ground,8.54,ng/g,,mg/m3
+Phenylacetaldehyde,Hernandez 2023,Regular Ground Beef,Ground,11.85,ng/g,,mg/m3
+Phenylacetaldehyde,Hernandez 2023,Beyond Meat,Plant-based,6.1,ng/g,,mg/m3
+Phenylacetaldehyde,Hernandez 2023,Impossible Burger,Plant-based,18.21,ng/g,,mg/m3
+Phenylacetaldehyde,Hernandez 2023,Third Retail Brand,Plant-based,10.1,ng/g,,mg/m3
+2-Methylbutanal,Hernandez 2023,Lean Ground Beef,Ground,18.1,ng/g,,mg/m3
+2-Methylbutanal,Hernandez 2023,Regular Ground Beef,Ground,23.51,ng/g,,mg/m3
+2-Methylbutanal,Hernandez 2023,Beyond Meat,Plant-based,12.74,ng/g,,mg/m3
+2-Methylbutanal,Hernandez 2023,Impossible Burger,Plant-based,20.74,ng/g,,mg/m3
+2-Methylbutanal,Hernandez 2023,Third Retail Brand,Plant-based,15.56,ng/g,,mg/m3
+Acetaldehyde (Ethanal),Hernandez 2023,Lean Ground Beef,Ground,86.2,ng/g,,mg/m3
+Acetaldehyde (Ethanal),Hernandez 2023,Regular Ground Beef,Ground,116.84,ng/g,,mg/m3
+Acetaldehyde (Ethanal),Hernandez 2023,Beyond Meat,Plant-based,41.46,ng/g,,mg/m3
+Acetaldehyde (Ethanal),Hernandez 2023,Impossible Burger,Plant-based,73.27,ng/g,,mg/m3
+Acetaldehyde (Ethanal),Hernandez 2023,Third Retail Brand,Plant-based,58.09,ng/g,,mg/m3
+Dimethyl disulfide,Hernandez 2023,Lean Ground Beef,Ground,0.12,ng/g,,mg/m3
+Dimethyl disulfide,Hernandez 2023,Regular Ground Beef,Ground,0.12,ng/g,,mg/m3
+Dimethyl disulfide,Hernandez 2023,Beyond Meat,Plant-based,0.16,ng/g,,mg/m3
+Dimethyl disulfide,Hernandez 2023,Impossible Burger,Plant-based,0.39,ng/g,,mg/m3
+Dimethyl disulfide,Hernandez 2023,Third Retail Brand,Plant-based,0.27,ng/g,,mg/m3
+Diallyl sulfide,Hernandez 2023,Lean Ground Beef,Ground,4.21,ng/g,,mg/m3
+Diallyl sulfide,Hernandez 2023,Regular Ground Beef,Ground,2.91,ng/g,,mg/m3
+Diallyl sulfide,Hernandez 2023,Beyond Meat,Plant-based,5.36,ng/g,,mg/m3
+Diallyl sulfide,Hernandez 2023,Impossible Burger,Plant-based,13.61,ng/g,,mg/m3
+Diallyl sulfide,Hernandez 2023,Third Retail Brand,Plant-based,16.63,ng/g,,mg/m3
+Dimethyl sulfide,Hernandez 2023,Lean Ground Beef,Ground,11.74,ng/g,,mg/m3
+Dimethyl sulfide,Hernandez 2023,Regular Ground Beef,Ground,10.98,ng/g,,mg/m3
+Dimethyl sulfide,Hernandez 2023,Beyond Meat,Plant-based,13.46,ng/g,,mg/m3
+Dimethyl sulfide,Hernandez 2023,Impossible Burger,Plant-based,10.21,ng/g,,mg/m3
+Dimethyl sulfide,Hernandez 2023,Third Retail Brand,Plant-based,8.8,ng/g,,mg/m3
+Furfuryl sulfide,Hernandez 2023,Lean Ground Beef,Ground,21.68,ng/g,,mg/m3
+Furfuryl sulfide,Hernandez 2023,Regular Ground Beef,Ground,20.66,ng/g,,mg/m3
+Furfuryl sulfide,Hernandez 2023,Beyond Meat,Plant-based,20.85,ng/g,,mg/m3
+Furfuryl sulfide,Hernandez 2023,Impossible Burger,Plant-based,21.76,ng/g,,mg/m3
+Furfuryl sulfide,Hernandez 2023,Third Retail Brand,Plant-based,27.3,ng/g,,mg/m3
+Carbon disulfide,Hernandez 2023,Lean Ground Beef,Ground,53.96,ng/g,,mg/m3
+Carbon disulfide,Hernandez 2023,Regular Ground Beef,Ground,32.46,ng/g,,mg/m3
+Carbon disulfide,Hernandez 2023,Beyond Meat,Plant-based,15.59,ng/g,,mg/m3
+Carbon disulfide,Hernandez 2023,Impossible Burger,Plant-based,74.23,ng/g,,mg/m3
+Carbon disulfide,Hernandez 2023,Third Retail Brand,Plant-based,20.58,ng/g,,mg/m3
+Methanethiol (Methyl mercaptan),Hernandez 2023,Lean Ground Beef,Ground,25.27,ng/g,,mg/m3
+Methanethiol (Methyl mercaptan),Hernandez 2023,Regular Ground Beef,Ground,54.48,ng/g,,mg/m3
+Methanethiol (Methyl mercaptan),Hernandez 2023,Beyond Meat,Plant-based,19.17,ng/g,,mg/m3
+Methanethiol (Methyl mercaptan),Hernandez 2023,Impossible Burger,Plant-based,28.82,ng/g,,mg/m3
+Methanethiol (Methyl mercaptan),Hernandez 2023,Third Retail Brand,Plant-based,30.68,ng/g,,mg/m3
+3-Methyl thiophene,Hernandez 2023,Lean Ground Beef,Ground,2.47,ng/g,,mg/m3
+3-Methyl thiophene,Hernandez 2023,Regular Ground Beef,Ground,2.44,ng/g,,mg/m3
+3-Methyl thiophene,Hernandez 2023,Beyond Meat,Plant-based,2.46,ng/g,,mg/m3
+3-Methyl thiophene,Hernandez 2023,Impossible Burger,Plant-based,4.08,ng/g,,mg/m3
+3-Methyl thiophene,Hernandez 2023,Third Retail Brand,Plant-based,2.46,ng/g,,mg/m3
+Methanethiol (Methyl mercaptan),NIE 2024,Chicken,Skin,310.45,ng/g,0.2,μg/kg
+Methanethiol (Methyl mercaptan),NIE 2024,Chicken,Breast,227.90,ng/g,0.2,μg/kg
+Methanethiol (Methyl mercaptan),NIE 2024,Chicken,Thighs,490.25,ng/g,0.2,μg/kg
+Hexanal,NIE 2024,Chicken,Skin,198.14,ng/g,5,μg/kg
+Hexanal,NIE 2024,Chicken,Breast,5227.44,ng/g,5,μg/kg
+Hexanal,NIE 2024,Chicken,Thighs,8662.19,ng/g,5,μg/kg
+"2,5-dimethyltetrahydrofuran",NIE 2024,Chicken,Skin,25.90,ng/g,9.5,μg/kg
+"2,5-dimethyltetrahydrofuran",NIE 2024,Chicken,Breast,ND,ng/g,9.5,μg/kg
+"2,5-dimethyltetrahydrofuran",NIE 2024,Chicken,Thighs,ND,ng/g,9.5,μg/kg
+eucalyptol,NIE 2024,Chicken,Skin,656.49,ng/g,1.1,μg/kg
+eucalyptol,NIE 2024,Chicken,Breast,123.00,ng/g,1.1,μg/kg
+eucalyptol,NIE 2024,Chicken,Thighs,183.71,ng/g,1.1,μg/kg
+"2,5-Dimethylpyrazine",NIE 2024,Chicken,Skin,102.99,ng/g,1.75,μg/kg
+"2,5-Dimethylpyrazine",NIE 2024,Chicken,Breast,ND,ng/g,1.75,μg/kg
+"2,5-Dimethylpyrazine",NIE 2024,Chicken,Thighs,38.19,ng/g,1.75,μg/kg
+2-Pentylfuran,NIE 2024,Chicken,Skin,43.01,ng/g,5.8,μg/kg
+2-Pentylfuran,NIE 2024,Chicken,Breast,32.45,ng/g,5.8,μg/kg
+2-Pentylfuran,NIE 2024,Chicken,Thighs,92.15,ng/g,5.8,μg/kg
+Dimethyl trisulfide,NIE 2024,Chicken,Skin,ND,ng/g,0.1,μg/kg
+Dimethyl trisulfide,NIE 2024,Chicken,Breast,167.50,ng/g,0.1,μg/kg
+Dimethyl trisulfide,NIE 2024,Chicken,Thighs,ND,ng/g,0.1,μg/kg
+2-ethyl-5-methylpyrazine,NIE 2024,Chicken,Skin,44.83,ng/g,16,μg/kg
+2-ethyl-5-methylpyrazine,NIE 2024,Chicken,Breast,ND,ng/g,16,μg/kg
+2-ethyl-5-methylpyrazine,NIE 2024,Chicken,Thighs,17.52,ng/g,16,μg/kg
+1-Octen-3-ol,NIE 2024,Chicken,Skin,ND,ng/g,1.5,μg/kg
+1-Octen-3-ol,NIE 2024,Chicken,Breast,699.37,ng/g,1.5,μg/kg
+1-Octen-3-ol,NIE 2024,Chicken,Thighs,1286.87,ng/g,1.5,μg/kg
+(E)-2-octenal,NIE 2024,Chicken,Skin,ND,ng/g,3,μg/kg
+(E)-2-octenal,NIE 2024,Chicken,Breast,27.69,ng/g,3,μg/kg
+(E)-2-octenal,NIE 2024,Chicken,Thighs,115.80,ng/g,3,μg/kg
+"3-ethyl-2,5-dimethylpyrazine",NIE 2024,Chicken,Skin,152.89,ng/g,8.6,μg/kg
+"3-ethyl-2,5-dimethylpyrazine",NIE 2024,Chicken,Breast,ND,ng/g,8.6,μg/kg
+"3-ethyl-2,5-dimethylpyrazine",NIE 2024,Chicken,Thighs,ND,ng/g,8.6,μg/kg
+Benzaldehyde,NIE 2024,Chicken,Skin,267.08,ng/g,750,μg/kg
+Benzaldehyde,NIE 2024,Chicken,Breast,173.87,ng/g,750,μg/kg
+Benzaldehyde,NIE 2024,Chicken,Thighs,186.32,ng/g,750,μg/kg
+(Z)-2-Octen-1-ol,NIE 2024,Chicken,Skin,ND,ng/g,20,μg/kg
+(Z)-2-Octen-1-ol,NIE 2024,Chicken,Breast,66.33,ng/g,20,μg/kg
+(Z)-2-Octen-1-ol,NIE 2024,Chicken,Thighs,121.39,ng/g,20,μg/kg
+carvone,NIE 2024,Chicken,Skin,729.92,ng/g,6.7,μg/kg
+carvone,NIE 2024,Chicken,Breast,131.50,ng/g,6.7,μg/kg
+carvone,NIE 2024,Chicken,Thighs,134.22,ng/g,6.7,μg/kg
+methyleugenol,NIE 2024,Chicken,Skin,686.30,ng/g,0.71,μg/kg
+methyleugenol,NIE 2024,Chicken,Breast,268.18,ng/g,0.71,μg/kg
+methyleugenol,NIE 2024,Chicken,Thighs,158.59,ng/g,0.71,μg/kg
+anethole,NIE 2024,Chicken,Skin,46234.75,ng/g,15,μg/kg
+anethole,NIE 2024,Chicken,Breast,28765.11,ng/g,15,μg/kg
+anethole,NIE 2024,Chicken,Thighs,27707.34,ng/g,15,μg/kg
+"(E,E)-2,4-decadienal",NIE 2024,Chicken,Skin,ND,ng/g,0.027,μg/kg
+"(E,E)-2,4-decadienal",NIE 2024,Chicken,Breast,ND,ng/g,0.027,μg/kg
+"(E,E)-2,4-decadienal",NIE 2024,Chicken,Thighs,47.33,ng/g,0.027,μg/kg
+Trimethylpyrazine,NIE 2024,Chicken,Skin,204.04,ng/g,350,μg/kg
+Trimethylpyrazine,NIE 2024,Chicken,Breast,ND,ng/g,350,μg/kg
+Trimethylpyrazine,NIE 2024,Chicken,Thighs,ND,ng/g,350,μg/kg
+Phenylacetaldehyde,NIE 2024,Chicken,Skin,ND,ng/g,6.3,μg/kg
+Phenylacetaldehyde,NIE 2024,Chicken,Breast,29.06,ng/g,6.3,μg/kg
+Phenylacetaldehyde,NIE 2024,Chicken,Thighs,30.65,ng/g,6.3,μg/kg
+(Z)-3-phenylacrylaldehyde,NIE 2024,Chicken,Skin,1217.77,ng/g,1.1,μg/kg
+(Z)-3-phenylacrylaldehyde,NIE 2024,Chicken,Breast,346.67,ng/g,1.1,μg/kg
+(Z)-3-phenylacrylaldehyde,NIE 2024,Chicken,Thighs,215.48,ng/g,1.1,μg/kg
+p-cresol,NIE 2024,Chicken,Skin,ND,ng/g,2.7,μg/kg
+p-cresol,NIE 2024,Chicken,Breast,ND,ng/g,2.7,μg/kg
+p-cresol,NIE 2024,Chicken,Thighs,26.49,ng/g,2.7,μg/kg
+4-hydroxy-5-methyl-3(2H)-furanone,NIE 2024,Chicken,Skin,85.49,ng/g,9,μg/kg
+4-hydroxy-5-methyl-3(2H)-furanone,NIE 2024,Chicken,Breast,116.09,ng/g,9,μg/kg
+4-hydroxy-5-methyl-3(2H)-furanone,NIE 2024,Chicken,Thighs,221.92,ng/g,9,μg/kg
+"2,3-dimethyl-5-ethylpyrazine",NIE 2024,Chicken,Skin,4.97,ng/g,0.0031,μg/kg
+"2,3-dimethyl-5-ethylpyrazine",NIE 2024,Chicken,Breast,ND,ng/g,0.0031,μg/kg
+"2,3-dimethyl-5-ethylpyrazine",NIE 2024,Chicken,Thighs,8.63,ng/g,0.0031,μg/kg
+Methylpyrazine,NIE 2024,Chicken,Skin,38.88,ng/g,30,μg/kg
+Methylpyrazine,NIE 2024,Chicken,Breast,10.39,ng/g,30,μg/kg
+Methylpyrazine,NIE 2024,Chicken,Thighs,31.51,ng/g,30,μg/kg
+2(5H)-furanone,NIE 2024,Chicken,Skin,115.97,ng/g,5,μg/kg
+2(5H)-furanone,NIE 2024,Chicken,Breast,ND,ng/g,5,μg/kg
+2(5H)-furanone,NIE 2024,Chicken,Thighs,ND,ng/g,5,μg/kg
+3-furaldehyde,NIE 2024,Chicken,Skin,12.56,ng/g,9.56,μg/kg
+3-furaldehyde,NIE 2024,Chicken,Breast,ND,ng/g,9.56,μg/kg
+3-furaldehyde,NIE 2024,Chicken,Thighs,8.73,ng/g,9.56,μg/kg
+2-Furanmethanol,NIE 2024,Chicken,Skin,281.89,ng/g,770,μg/kg
+2-Furanmethanol,NIE 2024,Chicken,Breast,ND,ng/g,770,μg/kg
+2-Furanmethanol,NIE 2024,Chicken,Thighs,ND,ng/g,770,μg/kg
+Hexanal,AN 2020,Silver Carp,Fish,480,ng/g,2.4,μg/kg
+Hexanal,AN 2020,Pacific Whiting,Fish,300,ng/g,2.4,μg/kg
+Hexanal,AN 2020,Alaskan Pollock,Fish,250,ng/g,2.4,μg/kg
+(E)-2-pentenal,AN 2020,Silver Carp,Fish,64,ng/g,1.5,μg/kg
+(E)-2-pentenal,AN 2020,Pacific Whiting,Fish,48,ng/g,1.5,μg/kg
+(E)-2-pentenal,AN 2020,Alaskan Pollock,Fish,47,ng/g,1.5,μg/kg
+(Z)-3-hexenal,AN 2020,Silver Carp,Fish,1.5,ng/g,0.12,μg/kg
+(Z)-3-hexenal,AN 2020,Pacific Whiting,Fish,0.68,ng/g,0.12,μg/kg
+(Z)-3-hexenal,AN 2020,Alaskan Pollock,Fish,0.58,ng/g,0.12,μg/kg
+(Z)-4-heptenal,AN 2020,Silver Carp,Fish,3.0,ng/g,0.0087,μg/kg
+(Z)-4-heptenal,AN 2020,Pacific Whiting,Fish,2.8,ng/g,0.0087,μg/kg
+(Z)-4-heptenal,AN 2020,Alaskan Pollock,Fish,2.6,ng/g,0.0087,μg/kg
+Octanal,AN 2020,Silver Carp,Fish,17,ng/g,3.4,μg/kg
+Octanal,AN 2020,Pacific Whiting,Fish,14,ng/g,3.4,μg/kg
+Octanal,AN 2020,Alaskan Pollock,Fish,16,ng/g,3.4,μg/kg
+Nonanal,AN 2020,Silver Carp,Fish,52,ng/g,2.8,μg/kg
+Nonanal,AN 2020,Pacific Whiting,Fish,40,ng/g,2.8,μg/kg
+Nonanal,AN 2020,Alaskan Pollock,Fish,42,ng/g,2.8,μg/kg
+(E)-2-octenal,AN 2020,Silver Carp,Fish,120,ng/g,3,μg/kg
+(E)-2-octenal,AN 2020,Pacific Whiting,Fish,33,ng/g,3,μg/kg
+(E)-2-octenal,AN 2020,Alaskan Pollock,Fish,53,ng/g,3,μg/kg
+"(E,E)-2,4-heptadienal",AN 2020,Silver Carp,Fish,26,ng/g,15.4,μg/kg
+"(E,E)-2,4-heptadienal",AN 2020,Pacific Whiting,Fish,16,ng/g,15.4,μg/kg
+"(E,E)-2,4-heptadienal",AN 2020,Alaskan Pollock,Fish,17,ng/g,15.4,μg/kg
+(E)-2-nonenal,AN 2020,Silver Carp,Fish,10,ng/g,0.19,μg/kg
+(E)-2-nonenal,AN 2020,Pacific Whiting,Fish,14,ng/g,0.19,μg/kg
+(E)-2-nonenal,AN 2020,Alaskan Pollock,Fish,12,ng/g,0.19,μg/kg
+(Z)-4-decenal,AN 2020,Silver Carp,Fish,16,ng/g,0.051,μg/kg
+(Z)-4-decenal,AN 2020,Pacific Whiting,Fish,3.3,ng/g,0.051,μg/kg
+(Z)-4-decenal,AN 2020,Alaskan Pollock,Fish,4.4,ng/g,0.051,μg/kg
+"(E,Z)-2,6-nonadienal",AN 2020,Silver Carp,Fish,7.9,ng/g,0.0045,μg/kg
+"(E,Z)-2,6-nonadienal",AN 2020,Pacific Whiting,Fish,4.9,ng/g,0.0045,μg/kg
+"(E,Z)-2,6-nonadienal",AN 2020,Alaskan Pollock,Fish,5.9,ng/g,0.0045,μg/kg
+"(E,E)-2,4-octadienal",AN 2020,Silver Carp,Fish,4.4,ng/g,2.6,μg/kg
+"(E,E)-2,4-octadienal",AN 2020,Pacific Whiting,Fish,3.8,ng/g,2.6,μg/kg
+"(E,E)-2,4-octadienal",AN 2020,Alaskan Pollock,Fish,4.3,ng/g,2.6,μg/kg
+4-ethylbenzaldehyde,AN 2020,Silver Carp,Fish,4.3,ng/g,4,μg/kg
+4-ethylbenzaldehyde,AN 2020,Pacific Whiting,Fish,4.2,ng/g,4,μg/kg
+4-ethylbenzaldehyde,AN 2020,Alaskan Pollock,Fish,4.3,ng/g,4,μg/kg
+"(E,E)-2,4-nonadienal",AN 2020,Silver Carp,Fish,7.8,ng/g,0.046,μg/kg
+"(E,E)-2,4-nonadienal",AN 2020,Pacific Whiting,Fish,5.9,ng/g,0.046,μg/kg
+"(E,E)-2,4-nonadienal",AN 2020,Alaskan Pollock,Fish,5.8,ng/g,0.046,μg/kg
+"(E,Z)-2,4-decadienal",AN 2020,Silver Carp,Fish,8.1,ng/g,0.07,μg/kg
+"(E,Z)-2,4-decadienal",AN 2020,Pacific Whiting,Fish,1.2,ng/g,0.07,μg/kg
+"(E,Z)-2,4-decadienal",AN 2020,Alaskan Pollock,Fish,1.9,ng/g,0.07,μg/kg
+"(E,E)-2,4-decadienal",AN 2020,Silver Carp,Fish,21,ng/g,0.027,μg/kg
+"(E,E)-2,4-decadienal",AN 2020,Pacific Whiting,Fish,6.8,ng/g,0.027,μg/kg
+"(E,E)-2,4-decadienal",AN 2020,Alaskan Pollock,Fish,6.6,ng/g,0.027,μg/kg
+"(E,E,Z)-2,4,6-nonatrienal",AN 2020,Silver Carp,Fish,28,ng/g,4.4,μg/kg
+"(E,E,Z)-2,4,6-nonatrienal",AN 2020,Pacific Whiting,Fish,7.8,ng/g,4.4,μg/kg
+"(E,E,Z)-2,4,6-nonatrienal",AN 2020,Alaskan Pollock,Fish,11,ng/g,4.4,μg/kg
+"(E)-4,5-epoxy-(E)-2-decenal",AN 2020,Silver Carp,Fish,11,ng/g,0.038,μg/kg
+"(E)-4,5-epoxy-(E)-2-decenal",AN 2020,Pacific Whiting,Fish,4.9,ng/g,0.038,μg/kg
+"(E)-4,5-epoxy-(E)-2-decenal",AN 2020,Alaskan Pollock,Fish,7.1,ng/g,0.038,μg/kg
+vanillin,AN 2020,Silver Carp,Fish,6.1,ng/g,53,μg/kg
+vanillin,AN 2020,Pacific Whiting,Fish,5.9,ng/g,53,μg/kg
+vanillin,AN 2020,Alaskan Pollock,Fish,6.3,ng/g,53,μg/kg
+Butanoic acid (Butyric acid),AN 2020,Silver Carp,Fish,68,ng/g,2400,μg/kg
+Butanoic acid (Butyric acid),AN 2020,Pacific Whiting,Fish,63,ng/g,2400,μg/kg
+Butanoic acid (Butyric acid),AN 2020,Alaskan Pollock,Fish,54,ng/g,2400,μg/kg
+2-Methylbutanoic acid,AN 2020,Silver Carp,Fish,140,ng/g,2200,μg/kg
+2-Methylbutanoic acid,AN 2020,Pacific Whiting,Fish,140,ng/g,2200,μg/kg
+2-Methylbutanoic acid,AN 2020,Alaskan Pollock,Fish,6.4,ng/g,2200,μg/kg
+3-Methylbutanoic acid (Isovaleric acid),AN 2020,Silver Carp,Fish,200,ng/g,490,μg/kg
+3-Methylbutanoic acid (Isovaleric acid),AN 2020,Pacific Whiting,Fish,17,ng/g,490,μg/kg
+3-Methylbutanoic acid (Isovaleric acid),AN 2020,Alaskan Pollock,Fish,17,ng/g,490,μg/kg
+Hexanoic acid,AN 2020,Silver Carp,Fish,500,ng/g,890,μg/kg
+Hexanoic acid,AN 2020,Pacific Whiting,Fish,170,ng/g,890,μg/kg
+Hexanoic acid,AN 2020,Alaskan Pollock,Fish,130,ng/g,890,μg/kg
+Octanoic acid,AN 2020,Silver Carp,Fish,75,ng/g,3000,μg/kg
+Octanoic acid,AN 2020,Pacific Whiting,Fish,66,ng/g,3000,μg/kg
+Octanoic acid,AN 2020,Alaskan Pollock,Fish,69,ng/g,3000,μg/kg
+1-Octen-3-one,AN 2020,Silver Carp,Fish,6.0,ng/g,0.16,μg/kg
+1-Octen-3-one,AN 2020,Pacific Whiting,Fish,3.8,ng/g,0.16,μg/kg
+1-Octen-3-one,AN 2020,Alaskan Pollock,Fish,3.9,ng/g,0.16,μg/kg
+1-Octen-3-ol,AN 2020,Silver Carp,Fish,78,ng/g,1.2,μg/kg
+1-Octen-3-ol,AN 2020,Pacific Whiting,Fish,14,ng/g,1.2,μg/kg
+1-Octen-3-ol,AN 2020,Alaskan Pollock,Fish,13,ng/g,1.2,μg/kg
+Dimethyl sulfide,AN 2020,Silver Carp,Fish,4.6,ng/g,0.84,μg/kg
+Dimethyl sulfide,AN 2020,Pacific Whiting,Fish,1.5,ng/g,0.84,μg/kg
+Dimethyl sulfide,AN 2020,Alaskan Pollock,Fish,4.1,ng/g,0.84,μg/kg
+Dimethyl disulfide,AN 2020,Silver Carp,Fish,1.3,ng/g,1.1,μg/kg
+Dimethyl disulfide,AN 2020,Pacific Whiting,Fish,6.2,ng/g,1.1,μg/kg
+Dimethyl disulfide,AN 2020,Alaskan Pollock,Fish,0.53,ng/g,1.1,μg/kg
+Dimethyl trisulfide,AN 2020,Silver Carp,Fish,0.43,ng/g,0.0099,μg/kg
+Dimethyl trisulfide,AN 2020,Pacific Whiting,Fish,1.4,ng/g,0.0099,μg/kg
+Dimethyl trisulfide,AN 2020,Alaskan Pollock,Fish,0.62,ng/g,0.0099,μg/kg
+Methional,AN 2020,Silver Carp,Fish,ND,ng/g,0.2,μg/kg
+Methional,AN 2020,Pacific Whiting,Fish,3.1,ng/g,0.2,μg/kg
+Methional,AN 2020,Alaskan Pollock,Fish,3.8,ng/g,0.2,μg/kg
+4-methylphenol,AN 2020,Silver Carp,Fish,4.5,ng/g,3.9,μg/kg
+4-methylphenol,AN 2020,Pacific Whiting,Fish,3.5,ng/g,3.9,μg/kg
+4-methylphenol,AN 2020,Alaskan Pollock,Fish,3.1,ng/g,3.9,μg/kg
+4-vinyl-2-methoxy-phenol,AN 2020,Silver Carp,Fish,6.1,ng/g,5.1,μg/kg
+4-vinyl-2-methoxy-phenol,AN 2020,Pacific Whiting,Fish,5.6,ng/g,5.1,μg/kg
+4-vinyl-2-methoxy-phenol,AN 2020,Alaskan Pollock,Fish,5.5,ng/g,5.1,μg/kg

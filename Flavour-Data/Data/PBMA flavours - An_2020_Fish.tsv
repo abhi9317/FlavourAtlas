@@ -1,0 +1,35 @@
+	SC = Silver Carp	PW = Pacific Whiting	AP=Alaskan Pollock					
+								
+Compound	Category	Threshold (µg/L)	Conc. SC (µg/kg)	Conc. PW (µg/kg)	Conc. AP (µg/kg)	OAV SC	OAV PW	OAV AP
+hexanal	Aldehydes	2.4	480 ± 10	300 ± 10	250 ± 30	198	125	106
+(E)-2-pentenal	Aldehydes	1.5	64 ± 1	48 ± 7	47 ± 1	43	32	31
+(Z)-3-hexenal	Aldehydes	0.12	1.5 ± 0.4	0.68 ± 0.01	0.58 ± 0.01	12	6	5
+(Z)-4-heptenal	Aldehydes	0.0087	3.0 ± 0.1	2.8 ± 0	2.6 ± 0.2	348	321	297
+octanal	Aldehydes	3.4	17 ± 1	14 ± 2	16 ± 2	5	4	5
+nonanal	Aldehydes	2.8	52 ± 0	40 ± 2	42 ± 4	18	14	15
+(E)-2-octenal	Aldehydes	3	120 ± 10	33 ± 3	53 ± 2	40	11	18
+(E,E)-2,4-heptadienal	Aldehydes	15.4	26 ± 2	16 ± 0	17 ± 2	2	1	1
+(E)-2-nonenal	Aldehydes	0.19	10 ± 1	14 ± 0	12 ± 2	55	72	61
+(Z)-4-decenal	Aldehydes	0.051	16 ± 1	3.3 ± 0	4.4 ± 0.2	320	66	88
+(E,Z)-2,6-nonadienal	Aldehydes	0.0045	7.9 ± 0.7	4.9 ± 0.4	5.9 ± 1	1747	1099	1316
+(E,E)-2,4-octadienal	Aldehydes	2.6	4.4 ± 0.2	3.8 ± 0	4.3 ± 0.3	2	1	2
+4-ethylbenzaldehyde	Aldehydes	4	4.3 ± 0.1	4.2 ± 0.1	4.3 ± 0.1	1	1	1
+(E,E)-2,4-nonadienal	Aldehydes	0.046	7.8 ± 0.9	5.9 ± 0.1	5.8 ± 0.4	170	128	127
+(E,Z)-2,4-decadienal	Aldehydes	0.07	8.1 ± 0.7	1.2 ± 0.1	1.9 ± 0.3	116	17	27
+(E,E)-2,4-decadienal	Aldehydes	0.027	21 ± 0	6.8 ± 0.4	6.6 ± 0.6	781	253	244
+(E,E,Z)-2,4,6-nonatrienal	Aldehydes	4.4	28 ± 2	7.8 ± 0.8	11 ± 2	4	2	3
+(E)-4,5-epoxy-(E)-2-decenal	Aldehydes	0.038	11 ± 1	4.9 ± 0.6	7.1 ± 0.6	386	176	255
+vanillin	Aldehydes	53	6.1 ± 0.5	5.9 ± 0.3	6.3 ± 0.5	<1	<1	<1
+butanoic acid	Acids	2400	68 ± 3	63 ± 4	54 ± 9	<1	<1	<1
+2-methylbutanoic acid	Acids	2200	140 ± 10	140 ± 9	6.4 ± 0.5	<1	<1	<1
+3-methylbutanoic acid	Acids	490	200 ± 6	17 ± 4	17 ± 1	<1	<1	<1
+hexanoic acid	Acids	890	500 ± 5	170 ± 20	130 ± 10	<1	<1	<1
+octanoic acid	Acids	3000	75 ± 2	66 ± 2	69 ± 5	<1	<1	<1
+1-octen-3-one	Acetones/Alcohols	0.16	6.0 ± 1	3.8 ± 0.8	3.9 ± 0.8	37	24	24
+1-octen-3-ol	Acetones/Alcohols	1.2	78 ± 6	14 ± 1	13 ± 1	65	12	11
+dimethyl sulfide	Sulfur Compounds	0.84	4.6 ± 0.4	1.5 ± 0.4	4.1 ± 0.8	5	2	5
+dimethyl disulfide	Sulfur Compounds	1.1	1.3 ± 0	6.2 ± 0.3	0.53 ± 0.1	1	6	<1
+dimethyl trisulfide	Sulfur Compounds	0.0099	0.43 ± 0.1	1.4 ± 0.1	0.62 ± 0	40	141	61
+methional	Sulfur Compounds	0.2	ND	3.1 ± 0.2	3.8 ± 0.1	ND	16	19
+4-methylphenol	Others	3.9	4.5 ± 0.4	3.5 ± 0.1	3.1 ± 0.1	1	<1	<1
+4-vinyl-2-methoxy-phenol	Others	5.1	6.1 ± 0.1	5.6 ± 0.1	5.5 ± 0	1	1	1
