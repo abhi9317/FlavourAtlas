@@ -486,10 +486,11 @@
         // Track current view mode
         let currentView = 'oav';
 
-        // Load data
+        // Load data - paths work for both local and GitHub Pages
+        const basePath = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' ? 'App/' : 'App/';
         Promise.all([
-            d3.csv('App/volatiles_concentrations.csv'),
-            d3.tsv('App/volatile_fingerprint.tsv')
+            d3.csv(basePath + 'volatiles_concentrations.csv'),
+            d3.tsv(basePath + 'volatile_fingerprint.tsv')
         ]).then(([concentrations, fingerprint]) => {
 
             // Create a map of compound to chemical class
