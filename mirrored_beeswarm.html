@@ -312,7 +312,7 @@
         }
 
         .legend-item text {
-            font-size: 13px;
+            font-size: 18px;
             fill: var(--text-primary);
             font-weight: 500;
         }
@@ -431,7 +431,7 @@
         <div id="stats" class="stats-panel"></div>
 
         <div class="footnote">
-            <a href="#" style="color: var(--accent-plant); text-decoration: none; border-bottom: 1px dashed var(--accent-plant);">Click here for more on the methodology</a>
+            <a href="https://github.com/abhi9317/FlavourAtlas/blob/main/METHODOLOGY.md" target="_blank" style="color: var(--accent-plant); text-decoration: none; border-bottom: 1px dashed var(--accent-plant);">Click here for more on the methodology</a>
         </div>
 
         <div class="sources">
@@ -442,9 +442,9 @@
 
     <script>
         // Configuration
-        const margin = { top: 80, right: 200, bottom: 120, left: 320 };
-        const width = 1400 - margin.left - margin.right;
-        const height = 900 - margin.top - margin.bottom;
+        const margin = { top: 80, right: 260, bottom: 160, left: 320 };
+        const width = 1500 - margin.left - margin.right;
+        const height = 1000 - margin.top - margin.bottom;
         const middleY = height / 2;
 
         // Brand-aligned color palette - 4 main colors
@@ -863,7 +863,8 @@
                 .attr('transform', 'rotate(-35)')
                 .style('text-anchor', 'end')
                 .attr('dx', '-0.8em')
-                .attr('dy', '0.3em');
+                .attr('dy', '0.3em')
+                .style('font-size', viewMode === 'oav' ? '18px' : '13px');
 
             // Create beeswarm simulation for each chemical class
             chemicalClasses.forEach(chemClass => {
@@ -1006,15 +1007,22 @@
                 .attr('class', 'legend-title')
                 .attr('x', 0)
                 .attr('y', 0)
+                .style('font-size', '18px')
                 .text('Products');
 
             let legendY = 25;
 
             if (viewMode === 'fingerprint') {
                 // Simplified 4-category legend for fingerprint view
-                const categories = ['Beef', 'Pork', 'Chicken', 'Plant-Based'];
+                let categoriesToShow;
+                if (selectedMeat === 'all') {
+                    categoriesToShow = ['Beef', 'Pork', 'Chicken', 'Plant-Based'];
+                } else {
+                    // Only show selected category and Plant-Based
+                    categoriesToShow = [selectedMeat, 'Plant-Based'];
+                }
 
-                categories.forEach(category => {
+                categoriesToShow.forEach(category => {
                     const item = legend.append('g')
                         .attr('class', 'legend-item')
                         .attr('transform', `translate(0, ${legendY})`);
@@ -1030,31 +1038,13 @@
                     item.append('text')
                         .attr('x', 26)
                         .attr('y', 13)
+                        .style('font-size', '18px')
                         .text(category);
 
                     legendY += 30;
                 });
             } else {
                 // OAV view legend with specific products
-                // Plant legend
-                const plantLegend = legend.append('g')
-                    .attr('class', 'legend-item')
-                    .attr('transform', `translate(0, ${legendY})`);
-
-                plantLegend.append('rect')
-                    .attr('x', 0)
-                    .attr('y', 0)
-                    .attr('width', 18)
-                    .attr('height', 18)
-                    .attr('rx', 3)
-                    .attr('fill', plantColor);
-
-                plantLegend.append('text')
-                    .attr('x', 26)
-                    .attr('y', 13)
-                    .text('Plant-Based');
-
-                legendY += 35;
 
                 // Meat legends - organized by color intensity (dark to light)
                 const colorOrder = [
@@ -1077,6 +1067,7 @@
                     meatsToShow = [selectedMeat];
                 }
 
+                // Show animal products first
                 meatsToShow.forEach(product => {
                     const color = meatColors[product] || '#9a5b2b'; // Fallback color
                     const item = legend.append('g')
@@ -1094,10 +1085,33 @@
                     item.append('text')
                         .attr('x', 26)
                         .attr('y', 13)
+                        .style('font-size', '18px')
                         .text(product);
 
                     legendY += 30;
                 });
+
+                // Then show Plant-Based
+                legendY += 5; // Add a small gap
+                const plantLegend = legend.append('g')
+                    .attr('class', 'legend-item')
+                    .attr('transform', `translate(0, ${legendY})`);
+
+                plantLegend.append('rect')
+                    .attr('x', 0)
+                    .attr('y', 0)
+                    .attr('width', 18)
+                    .attr('height', 18)
+                    .attr('rx', 3)
+                    .attr('fill', plantColor);
+
+                plantLegend.append('text')
+                    .attr('x', 26)
+                    .attr('y', 13)
+                    .style('font-size', '18px')
+                    .text('Plant-Based');
+
+                legendY += 30;
             }
 
             // Add OAV size legend (only for OAV view)
@@ -1108,6 +1122,7 @@
                     .attr('class', 'legend-title')
                     .attr('x', 0)
                     .attr('y', legendY)
+                    .style('font-size', '18px')
                     .text('OAV Scale');
 
                 legendY += 25;
@@ -1127,6 +1142,7 @@
                     item.append('text')
                         .attr('x', 26)
                         .attr('y', 13)
+                        .style('font-size', '18px')
                         .text(`${oav >= 1 ? oav.toFixed(0) : oav.toFixed(1)}`);
 
                     legendY += Math.max(25, sizeScale(oav) * 2 + 10);
